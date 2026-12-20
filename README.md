@@ -4,7 +4,9 @@ Static, dependency-free, English (Conrad Challenge 2026–27 requires English su
 All content follows *StepStride_LoadSense_InnovationBrief_VersionH4_20261220.md* (H4 supersedes Version H).
 H4 adds: three jobs (fit verification, proposed replacement timing, strength-training load), 4–5 gym deposits (not revenue, units undelivered), two clinics (Shenzhen, Qinghai), ethics/regulatory note, AOK payer precedent [24], USD 200–800 price signal [25].
 
-Preview: open `index.html`, or run `python3 -m http.server 8080` in this folder.
+Live: https://stepstride-website.pages.dev (Cloudflare Pages, connected to GitHub `yulan32feixiao/stepstride-website`; every push to `main` redeploys).
+Preview locally: run `python3 -m http.server 8080` in this folder and open http://localhost:8080/ — do not open `index.html` via `file://`, because browsers block the LinkPod viewer's `.glb`/`.wasm` fetch there.
+Cloudflare Pages build settings: Framework preset `None`, Build command `exit 0`, Build output directory `/`.
 Deploy: any static host with a public direct link (Netlify Drop, Cloudflare Pages, GitHub Pages, Vercel).
 
 ## Sections
