@@ -1,0 +1,989 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="StepStride LoadSense gives clinics, gyms and 3D-insole wearers a load record: fit verification, a proposed replacement-timing signal and strength-training load analysis, from a sensorized insole, a pre-registered protocol and a clinic report that says Pass, Fail or Cannot decide.">
+  <meta name="theme-color" content="#0a0f15">
+  <title>StepStride — Load symmetry, not just a scan.</title>
+  <meta name="claude:search" content="A one-page website for StepStride, a student project giving clinics, gyms and 3D-insole wearers an in-shoe load record for fit verification, replacement timing and strength-training load. Visitors scroll through the problem, method, an interactive 3D concept model, exploratory R01 evidence charts, protocol, market, business model, Lean Canvas, team and references. Dark hero with paper-toned sections, serif headlines and left/right foot colour coding.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="styles.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- LOGO: final StepStride mark (vector-traced from the team logo, 2026-12-20). Full lockups in assets/stepstride-logo-*.svg -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="StepStride — back to top">
+        <svg class="brand-mark" viewBox="530 580 986 611" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M683.5 1169.3C613.6 1161.0 566.0 1118.8 554.3 1054.8C551.7 1040.5 551.9 1004.8 554.7 992.0C560.8 964.3 574.1 942.7 595.9 925.2C611.4 912.7 625.4 904.8 661.5 888.1C739.6 851.8 790.8 816.0 897.0 723.5C965.6 663.7 989.7 646.1 1030.4 626.4C1056.2 613.9 1084.5 605.7 1111.8 602.9C1131.0 600.9 1173.4 602.2 1191.0 605.3C1249.5 615.6 1304.5 645.7 1367.5 701.8C1443.1 769.2 1483.9 834.8 1493.6 904.9C1496.0 922.3 1495.1 968.6 1492.1 982.3C1478.8 1042.9 1438.0 1082.7 1378.0 1093.6C1366.2 1095.8 1334.2 1096.6 1318.3 1095.1C1292.7 1092.7 1274.2 1087.9 1231.8 1072.6C1152.1 1044.0 1121.4 1039.8 1069.3 1050.6C1033.7 1057.9 1005.4 1068.9 933.6 1103.4C840.4 1148.3 801.8 1162.0 751.7 1168.5C740.9 1169.9 692.9 1170.5 683.5 1169.3ZM728.5 1135.4C770.6 1132.1 821.4 1114.4 904.5 1074.0C1009.3 1023.0 1049.4 1011.0 1114.6 1011.0C1163.3 1011.0 1184.5 1015.4 1252.5 1039.5C1308.0 1059.2 1331.4 1064.0 1354.8 1060.6C1418.4 1051.2 1460.7 1002.1 1460.4 938.0C1460.2 893.4 1438.6 841.9 1399.4 792.5C1388.2 778.5 1343.5 733.7 1326.5 719.6C1268.7 671.6 1223.4 647.9 1172.5 638.9C1122.6 630.0 1068.9 644.4 1014.0 681.2C989.9 697.4 975.2 709.3 926.8 751.3C887.9 785.0 879.5 792.1 862.5 806.1C803.8 854.3 754.2 886.8 698.5 913.5C688.6 918.3 672.8 925.9 663.4 930.5C615.6 953.9 594.0 978.0 587.6 1015.2C586.3 1022.7 586.3 1025.0 587.5 1033.2C595.2 1084.5 632.8 1122.6 686.5 1133.4C696.3 1135.4 711.1 1136.9 716.5 1136.4C718.7 1136.2 724.1 1135.8 728.5 1135.4ZM712.9 1104.9C668.6 1098.4 638.6 1071.4 632.9 1033.1C631.3 1022.1 632.3 995.6 634.5 987.5C640.1 967.6 654.3 949.7 676.3 935.0C681.4 931.6 702.1 920.6 722.5 910.6C769.8 887.3 796.9 871.8 827.5 850.6C859.9 828.3 879.4 813.1 923.5 776.0C939.5 762.5 958.4 746.8 965.6 741.0C1017.4 699.4 1060.2 678.5 1105.9 672.5C1118.5 670.8 1160.5 670.5 1173.0 672.0C1221.9 677.9 1268.3 699.6 1319.0 740.3C1398.1 803.7 1430.3 860.1 1427.7 930.4C1426.9 953.3 1423.3 968.4 1415.1 983.6C1395.1 1020.6 1360.8 1037.0 1308.0 1034.5C1280.4 1033.3 1260.0 1028.2 1221.4 1013.2C1143.5 982.8 1115.0 978.9 1063.0 991.6C1032.5 999.1 1006.9 1009.6 951.2 1037.8C859.8 1083.9 824.6 1097.6 780.8 1104.0C766.6 1106.1 724.8 1106.7 712.9 1104.9ZM763.5 1070.4C799.7 1065.4 833.8 1052.3 912.3 1013.2C989.6 974.7 1007.6 967.1 1042.0 958.4C1066.6 952.2 1079.9 950.7 1111.0 950.7C1156.9 950.7 1178.1 955.3 1237.7 978.3C1281.2 995.1 1297.7 999.5 1317.0 999.4C1331.4 999.4 1343.1 996.2 1354.8 989.3C1380.7 973.9 1396.7 941.7 1392.5 913.5C1385.8 869.1 1358.7 827.3 1308.0 783.4C1258.9 740.9 1212.5 715.8 1167.5 707.4C1152.7 704.6 1126.2 704.8 1112.1 707.9C1065.3 717.9 1030.6 738.3 962.5 796.0C871.1 873.3 829.2 901.7 745.5 943.0C705.1 962.9 697.2 967.8 685.0 980.0C671.3 993.6 664.7 1009.3 667.6 1020.8C674.8 1048.8 699.3 1067.5 734.5 1071.9C742.3 1072.8 747.5 1072.6 763.5 1070.4Z"/><path fill="#2f6bff" fill-rule="evenodd" d="M785.0 1031.9C771.8 1029.7 759.4 1020.7 753.7 1009.1C750.7 1002.9 750.5 1001.9 750.1 989.1C749.6 967.5 752.5 959.2 765.3 946.2C776.3 935.1 787.5 928.4 835.5 904.2C884.6 879.5 903.7 866.4 962.5 817.5C990.0 794.6 1002.5 784.7 1014.0 777.0C1041.7 758.5 1067.2 747.2 1094.5 741.4C1109.4 738.2 1147.5 736.9 1166.2 739.0C1209.7 743.6 1252.9 763.2 1296.6 798.1C1331.4 825.9 1351.2 851.4 1358.1 877.7C1360.7 887.5 1361.4 919.0 1359.1 928.0C1353.6 950.7 1335.8 967.7 1312.8 972.4C1301.2 974.8 1274.6 974.6 1262.0 972.0C1249.0 969.4 1228.3 961.8 1202.0 950.0C1161.1 931.7 1125.2 922.4 1104.1 924.5C1060.1 928.8 1030.1 939.8 969.0 973.7C896.7 1013.8 869.2 1025.7 835.6 1031.5C825.7 1033.2 794.4 1033.4 785.0 1031.9ZM820.8 996.4C848.8 990.6 881.3 976.4 935.5 946.2C983.4 919.6 997.2 912.9 1024.0 903.3C1052.7 893.1 1074.1 889.7 1109.5 889.6C1144.0 889.6 1161.0 892.4 1190.5 902.8C1206.2 908.4 1204.8 907.8 1233.5 920.5C1267.4 935.4 1283.9 940.2 1293.9 938.0C1306.7 935.2 1316.7 927.2 1322.2 915.4C1325.8 907.7 1325.9 903.7 1322.9 894.9C1317.5 879.0 1308.8 866.0 1292.7 849.9C1244.2 801.3 1180.5 770.8 1133.0 773.3C1091.3 775.5 1051.5 795.8 995.5 843.4C931.9 897.5 913.2 909.9 835.7 949.3C809.0 962.9 801.2 967.8 793.6 976.1C786.8 983.5 785.9 986.2 789.1 989.7C796.1 997.2 806.4 999.4 820.8 996.4Z"/></svg>
+        <span class="brand-word">StepStride</span>
+        <span class="brand-tag">LoadSense</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="#problem">Problem</a>
+        <a href="#method">Method</a>
+        <a href="#model3d">3D Model</a>
+        <a href="#evidence">R01 Evidence</a>
+        <a href="#protocol">Protocol</a>
+        <a href="#market">Market</a>
+        <a href="#model">Model</a>
+        <a href="#canvas">Canvas</a>
+        <a href="#team">Team</a>
+        <a href="#sources">Sources</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============================== HERO ============================== -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="kicker">StepStride LoadSense · Fit · Replacement timing · Training load</p>
+          <h1>Load symmetry,<br><em>not just a scan.</em></h1>
+          <p class="lead">
+            Clinics, gyms and 3D-insole wearers lack a <strong>load record</strong>: a scan shows shape, not whether an
+            insole still fits, when to replace it, or how load is distributed in strength training. LoadSense is a
+            sensorized insole plus a pre-registered clinic protocol and a report (to build) that says
+            <strong>Pass, Fail — or Cannot decide.</strong>
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn--primary" href="#evidence">See the R01 evidence <span aria-hidden="true">→</span></a>
+            <a class="btn btn--ghost" href="#status">What exists, what doesn't</a>
+          </div>
+          <div class="hero-status chips" aria-label="Evidence status">
+            <span class="chip chip--explore">R01 exploratory · one adult</span>
+            <span class="chip chip--prereg">R02/R03 pre-registered · not collected</span>
+            <span class="chip chip--build">Kit &amp; report · to build</span>
+            <span class="chip chip--hyp">4–5 gym deposits · units not delivered</span>
+          </div>
+        </div>
+
+        <!-- PLACEHOLDER: HERO / INNOVATION IMAGE. Original vector illustration, not measured data and not final hardware. -->
+        <figure class="hero-visual reveal" aria-labelledby="hero-fig-cap">
+          <svg viewBox="0 0 520 460" role="img" aria-labelledby="hero-svg-title hero-svg-desc">
+            <title id="hero-svg-title">Left and right in-shoe sensor layouts with a symmetry readout</title>
+            <desc id="hero-svg-desc">Two insole outlines, each with eighteen sensor points, and a balance line between them. Illustrative only; the dot shading is not measured data.</desc>
+            <defs>
+              <radialGradient id="glowL" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#257de0" stop-opacity=".9"/><stop offset="1" stop-color="#257de0" stop-opacity="0"/></radialGradient>
+              <radialGradient id="glowR" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#f47230" stop-opacity=".9"/><stop offset="1" stop-color="#f47230" stop-opacity="0"/></radialGradient>
+              <path id="insole" d="M60 10 C88 10 104 34 106 64 C108 96 100 118 96 140 C92 162 98 190 98 222 C98 262 84 290 60 290 C36 290 22 264 22 226 C22 188 28 160 24 130 C20 98 18 70 24 46 C30 22 42 10 60 10 Z"/>
+              <g id="dots">
+                <circle cx="46" cy="40" r="5"/><circle cx="64" cy="36" r="5"/><circle cx="84" cy="44" r="5"/>
+                <circle cx="38" cy="80" r="5"/><circle cx="60" cy="78" r="5"/><circle cx="84" cy="82" r="5"/>
+                <circle cx="36" cy="120" r="5"/><circle cx="58" cy="118" r="5"/><circle cx="80" cy="122" r="5"/>
+                <circle cx="38" cy="160" r="5"/><circle cx="58" cy="160" r="5"/><circle cx="78" cy="162" r="5"/>
+                <circle cx="40" cy="202" r="5"/><circle cx="60" cy="202" r="5"/><circle cx="80" cy="204" r="5"/>
+                <circle cx="44" cy="248" r="5"/><circle cx="60" cy="256" r="5"/><circle cx="76" cy="248" r="5"/>
+              </g>
+            </defs>
+
+            <!-- left foot -->
+            <g transform="translate(70 40)">
+              <ellipse cx="60" cy="250" rx="50" ry="40" fill="url(#glowL)" opacity=".35"/>
+              <ellipse cx="54" cy="60" rx="46" ry="36" fill="url(#glowL)" opacity=".25"/>
+              <use href="#insole" fill="rgba(255,255,255,.04)" stroke="rgba(143,176,255,.65)" stroke-width="1.5"/>
+              <use href="#dots" fill="#8fb0ff" class="pulse-dots"/>
+              <text x="60" y="320" text-anchor="middle" fill="#9aa5b3" font-family="ui-monospace, monospace" font-size="12" letter-spacing="2">LEFT · 18 CH</text>
+            </g>
+            <!-- right foot (mirrored) -->
+            <g transform="translate(450 40) scale(-1 1)">
+              <ellipse cx="60" cy="250" rx="50" ry="40" fill="url(#glowR)" opacity=".35"/>
+              <ellipse cx="54" cy="60" rx="46" ry="36" fill="url(#glowR)" opacity=".25"/>
+              <use href="#insole" fill="rgba(255,255,255,.04)" stroke="rgba(255,170,130,.7)" stroke-width="1.5"/>
+              <use href="#dots" fill="#ffb08a" class="pulse-dots"/>
+            </g>
+            <text x="390" y="360" text-anchor="middle" fill="#9aa5b3" font-family="ui-monospace, monospace" font-size="12" letter-spacing="2">RIGHT · 18 CH</text>
+
+            <!-- balance readout -->
+            <g transform="translate(150 392)">
+              <rect width="220" height="52" rx="14" fill="rgba(10,15,21,.75)" stroke="rgba(255,255,255,.14)"/>
+              <line x1="24" y1="26" x2="196" y2="26" stroke="rgba(255,255,255,.25)" stroke-width="1"/>
+              <line x1="110" y1="14" x2="110" y2="38" stroke="#ffffff" stroke-width="1.5"/>
+              <circle cx="110" cy="26" r="6" fill="#ffffff" class="balance-dot"/>
+              <text x="24" y="44" fill="#8fb0ff" font-family="ui-monospace, monospace" font-size="10">L</text>
+              <text x="190" y="44" fill="#ffb08a" font-family="ui-monospace, monospace" font-size="10">R</text>
+              <text x="110" y="10" text-anchor="middle" fill="#9aa5b3" font-family="ui-monospace, monospace" font-size="9" letter-spacing="1.5">LOAD SYMMETRY</text>
+            </g>
+          </svg>
+          <figcaption class="hero-caption" id="hero-fig-cap">Illustration · ES-18P layout concept · not measured data</figcaption>
+        </figure>
+      </div>
+
+      <div class="container hero-strip reveal" aria-label="Key figures">
+        <div><b>3 winners</b><span>Comfort, support and peak load each chose a different insole in R01 <a class="ref" href="#ref-2">[2]</a></span></div>
+        <div><b>+11.9% / +8.1%</b><span>The flat reference itself drifted, left / right, from start (L0) to end (L1)</span></div>
+        <div><b>4–5</b><span>Gym users paid deposits after a shared demo for strength-training load analysis; units not delivered</span></div>
+        <div><b>2 clinics</b><span>Shenzhen and Qinghai expressed interest; no LOI. Two of their 3D-insole wearers need replacement timing</span></div>
+      </div>
+    </section>
+
+    <div class="truth-bar">
+      <div class="container">
+        <strong>Evidence status</strong>
+        <span>R01 is an exploratory single-subject method test. R02/R03 are pre-registered in v1.1 as amended by v1.2; their data are not collected. The kit, software and sample report are not built. Gym deposits are customer funds, not revenue; units are not delivered. No LOI, clinic payment, formal pilot or signed partner. No clinical outcome is claimed. <a href="#status">Full status →</a></span>
+      </div>
+    </div>
+
+    <!-- ============================== PROBLEM ============================== -->
+    <section class="section" id="problem">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="kicker"><span class="num">01</span> The problem</p>
+            <h2 class="h2">A scan shows shape.<br>Not load.</h2>
+          </div>
+          <p class="lead">
+            Clinics, gyms and 3D-insole wearers lack a load record. A scan shows shape — not whether an insole still
+            fits, when to replace it, or how load is distributed in strength training.
+          </p>
+        </div>
+
+        <div class="problem-grid">
+          <article class="card reveal">
+            <p class="kicker" style="margin-bottom:14px">Three-platform user study <a class="ref" href="#ref-1">[1]</a></p>
+            <p class="quote-big">Custom insoles did not reliably outperform stock insoles.</p>
+            <div class="chart" role="group" aria-labelledby="chA-t">
+              <p class="chart-title" id="chA-t">Reported resolution on X</p>
+              <p class="chart-sub">A-class authors with known outcomes</p>
+              <div class="hbars">
+                <div class="hbar hit" tabindex="0" data-tip="X · custom insoles: 49% reported resolution (A-class authors with known outcomes) [1]">
+                  <span class="lbl">Custom</span><span class="track"><span class="fill signal" style="--w:49%"></span></span><span class="val">49%</span>
+                </div>
+                <div class="hbar hit" tabindex="0" data-tip="X · stock insoles: 67% reported resolution (A-class authors with known outcomes) [1]">
+                  <span class="lbl">Stock</span><span class="track"><span class="fill muted" style="--w:67%"></span></span><span class="val">67%</span>
+                </div>
+              </div>
+            </div>
+            <p class="fine" style="margin-top:18px">
+              Xiaohongshu and Reddit were close; 22–40% of custom results were unknown. A-class means the author personally used a
+              foot-related solution — not necessarily an insole. Self-selected posts; AI-assisted labels; different platform samples.
+            </p>
+          </article>
+
+          <div style="display:grid; gap:20px">
+            <article class="card reveal">
+              <p class="kicker" style="margin-bottom:14px">Where it fails</p>
+              <h3 class="h3">The failure is adaptation.</h3>
+              <p class="muted">Support location, shoe fit, new pain and later failure. A scan captures shape — not the load through the
+              finished insole in the patient's own shoe.</p>
+            </article>
+            <article class="card reveal">
+              <p class="kicker" style="margin-bottom:14px">The clinic is already in the journey <a class="ref" href="#ref-1">[1]</a></p>
+              <div class="grid-2" style="gap:16px">
+                <div class="stat"><b>524</b><span>A-class entries mentioning doctors, podiatrists or clinics</span></div>
+                <div class="stat"><b>300</b><span>A-class entries mentioning rehab, PT or post-op</span></div>
+              </div>
+              <p class="fine" style="margin-top:14px">Report keyword counts; the term list and code will be attached.</p>
+            </article>
+            <article class="card reveal">
+              <p class="kicker" style="margin-bottom:14px">Even the reference moves <a class="ref" href="#ref-2">[2]</a></p>
+              <div class="grid-2" style="gap:16px">
+                <div class="stat"><b>11.9<span class="unit">%</span></b><span>Left-foot drift of the flat reference insole, start to end</span></div>
+                <div class="stat"><b>8.1<span class="unit">%</span></b><span>Right-foot drift of the same reference</span></div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="subhead reveal">
+          <h3>What outside evidence says</h3>
+          <span class="chip chip--future">Supports the rationale, not our device</span>
+        </div>
+        <div class="grid-4">
+          <article class="card reveal"><p class="kicker" style="margin-bottom:10px"><a class="ref" href="#ref-3">[3]</a> CADTH reviews</p><p>Custom versus prefabricated orthoses showed <strong>no significant difference in foot pain</strong> across five RCTs — so the premium needs verification.</p></article>
+          <article class="card reveal"><p class="kicker" style="margin-bottom:10px"><a class="ref" href="#ref-4">[4]</a> 3D-printed orthoses</p><p>Feasible, but <strong>early data are limited</strong>.</p></article>
+          <article class="card reveal"><p class="kicker" style="margin-bottom:10px"><a class="ref" href="#ref-5">[5]</a> Diabetic feet</p><p>3D-printed accommodative insoles also show <strong>offloading benefit</strong> in diabetic feet.</p></article>
+          <article class="card reveal"><p class="kicker" style="margin-bottom:10px"><a class="ref" href="#ref-8">[8]</a> Adherence</p><p>Adherence and follow-up are <strong>known problems</strong> with prescribed orthoses.</p></article>
+          <article class="card reveal"><p class="kicker" style="margin-bottom:10px"><a class="ref" href="#ref-18">[18]</a> ACLR</p><p>Plantar-pressure asymmetry is linked to <strong>return to sport</strong> after ACL reconstruction.</p></article>
+          <article class="card reveal"><p class="kicker" style="margin-bottom:10px"><a class="ref" href="#ref-19">[19]</a> Biofeedback</p><p>Gait retraining with <strong>visual biofeedback</strong> in runners with plantar fasciitis.</p></article>
+          <article class="card reveal"><p class="kicker" style="margin-bottom:10px"><a class="ref" href="#ref-20">[20]</a> Smart insole</p><p>A smart insole <strong>improved partial-weight-bearing compliance</strong>.</p></article>
+          <article class="card reveal" style="background:var(--ink);color:#fff;border-color:var(--ink)"><p class="kicker" style="margin-bottom:10px;color:#9aa5b3">Read carefully</p><p>This supports the rehab rationale — <strong>not our device</strong>.</p></article>
+        </div>
+        <p class="pullquote reveal">The need is not another insole. It is an <em>independent, repeatable check</em> before a clinic commits to a custom or 3D-printed insole.</p>
+        <p class="muted reveal">Our two early channels are gym/strength-training users and clinic 3D-insole wearers — not all shoes, not all consumers.</p>
+
+        <div class="subhead reveal"><h3>Fit is not the end. One load record, three jobs.</h3><span class="fine">Lean Canvas · Solution</span></div>
+        <div class="grid-3 jobs">
+          <article class="card reveal">
+            <span class="job-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4 4L19 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <h3 class="h3">Fit verification</h3>
+            <p class="muted">Verify the finished custom or 3D insole in the patient's own shoe, with a report that says when data cannot decide.</p>
+            <span class="chip chip--build">Protocol pre-registered · report to build</span>
+          </article>
+          <article class="card reveal">
+            <span class="job-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>
+            <h3 class="h3">Replacement timing</h3>
+            <p class="muted">Two existing clinic 3D-insole wearers need to know when to replace. A proposed arch-load deformation signal is a technically feasible path — not yet validated.</p>
+            <span class="chip chip--hyp">Proposed · not validated</span>
+          </article>
+          <article class="card reveal">
+            <span class="job-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 10v4M6 8v8M18 8v8M21 10v4M6 12h12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>
+            <h3 class="h3">Strength-training load</h3>
+            <p class="muted">4–5 gym users used a shared demo for strength-training load analysis and paid deposits. Units are not delivered.</p>
+            <span class="chip chip--hyp">Early use · not validated</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== METHOD ============================== -->
+    <section class="section section--white" id="method">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="kicker"><span class="num">02</span> The method</p>
+            <h2 class="h2">The innovation is a protocol,<br>not an insole.</h2>
+          </div>
+          <p class="lead">
+            An R02/R03 in-shoe verification protocol, pre-registered in v1.1 as amended by v1.2. The sensor is a commercial
+            ES-18P. The clinic's custom insole is the intervention; we measure what it does in the patient's own shoe.
+          </p>
+        </div>
+
+        <div class="stack-wrap">
+          <figure class="reveal" style="margin:0">
+            <svg viewBox="0 0 610 420" role="img" aria-labelledby="stack-t stack-d">
+              <title id="stack-t">The measurement stack</title>
+              <desc id="stack-d">Exploded view, top to bottom: foot, test insole, ES-18P sensor insole, shoe sole.</desc>
+              <defs>
+                <linearGradient id="slabS" x1="0" x2="1"><stop offset="0" stop-color="#2f6bff"/><stop offset="1" stop-color="#1c4fd0"/></linearGradient>
+              </defs>
+              <g font-family="ui-monospace, monospace" font-size="12" letter-spacing="1.5">
+                <!-- foot -->
+                <g transform="translate(0 20)">
+                  <path d="M120 60 L340 30 L420 60 L200 92 Z" fill="#f1d6c4" stroke="#c9a58e"/>
+                  <text x="440" y="66" fill="#5a626c">04 FOOT</text>
+                </g>
+                <!-- insole -->
+                <g transform="translate(0 110)">
+                  <path d="M120 60 L340 30 L420 60 L200 92 Z" fill="#e8e3d6" stroke="#b9b09b"/>
+                  <path d="M120 60 L200 92 L200 100 L120 68 Z" fill="#d3ccb9"/><path d="M200 92 L420 60 L420 68 L200 100 Z" fill="#c8c0aa"/>
+                  <text x="440" y="66" fill="#5a626c">03 TEST INSOLE</text>
+                </g>
+                <!-- sensor -->
+                <g transform="translate(0 200)">
+                  <path d="M120 60 L340 30 L420 60 L200 92 Z" fill="url(#slabS)" stroke="#1c4fd0"/>
+                  <g fill="#cfe0ff">
+                    <circle cx="190" cy="62" r="3"/><circle cx="225" cy="57" r="3"/><circle cx="260" cy="52" r="3"/><circle cx="295" cy="47" r="3"/><circle cx="330" cy="42" r="3"/><circle cx="360" cy="52" r="3"/>
+                    <circle cx="215" cy="72" r="3"/><circle cx="250" cy="67" r="3"/><circle cx="285" cy="62" r="3"/><circle cx="320" cy="57" r="3"/><circle cx="355" cy="62" r="3"/><circle cx="385" cy="60" r="3"/>
+                    <circle cx="170" cy="62" r="3"/><circle cx="240" cy="78" r="3"/><circle cx="275" cy="73" r="3"/><circle cx="310" cy="68" r="3"/><circle cx="345" cy="70" r="3"/><circle cx="205" cy="84" r="3"/>
+                  </g>
+                  <text x="440" y="60" fill="#1d4fd6" font-weight="700">02 ES-18P SENSOR</text>
+                  <text x="440" y="78" fill="#5a626c" font-size="10.5">18 ch / foot · ~20 Hz</text>
+                </g>
+                <!-- sole -->
+                <g transform="translate(0 290)">
+                  <path d="M110 62 L340 28 L432 62 L200 98 Z" fill="#2a323c" stroke="#0e141b"/>
+                  <path d="M110 62 L200 98 L200 112 L110 76 Z" fill="#1b2129"/><path d="M200 98 L432 62 L432 76 L200 112 Z" fill="#11161c"/>
+                  <text x="440" y="96" fill="#5a626c">01 SHOE SOLE</text>
+                </g>
+                <!-- load arrow -->
+                <g stroke="#f47230" stroke-width="2" fill="#f47230">
+                  <line x1="60" y1="70" x2="60" y2="350"/><path d="M53 342 L60 358 L67 342 Z"/>
+                </g>
+                <text x="48" y="210" fill="#b44920" transform="rotate(-90 48 210)" text-anchor="middle">LOAD THROUGH THE INSOLE</text>
+              </g>
+            </svg>
+          </figure>
+
+          <div class="reveal">
+            <ol class="layer-list">
+              <li><span class="idx">04</span><div><b>Foot</b><span>The patient, in their own shoe.</span></div></li>
+              <li><span class="idx">03</span><div><b>Test insole</b><span>The clinic's custom insole — the intervention being verified.</span></div></li>
+              <li class="is-sensor"><span class="idx">02</span><div><b>ES-18P sensor, under the insole</b><span>Measures load transmitted through the insole to the shoe: the insole–shoe interface load. A mechanical window into the musculoskeletal system — not muscle force, not foot pressure.</span></div></li>
+              <li><span class="idx">01</span><div><b>Shoe sole</b><span>Actual stack: shoe sole → sensor → insole → foot.</span></div></li>
+            </ol>
+            <p class="fine" style="margin-top:16px">Disclosure: manual v1.1 placed the sensor above the insole. The v1.2 correction note fixes the layer order <a class="ref" href="#ref-17">[17]</a>.</p>
+          </div>
+        </div>
+
+        <div class="subhead reveal"><h3>Five conditions</h3><span class="fine">Each insole is measured across all five</span></div>
+        <div class="cond-row">
+          <div class="cond reveal"><span class="code">Z</span><b>Empty shoe</b><span>Zero / baseline</span></div>
+          <div class="cond reveal"><span class="code">F</span><b>Suspended shoe</b><span>Free, unloaded</span></div>
+          <div class="cond reveal"><span class="code">S</span><b>Seated</b><span>Partial load</span></div>
+          <div class="cond reveal"><span class="code">T</span><b>Standing</b><span>Static full load</span></div>
+          <div class="cond reveal"><span class="code">W</span><b>Straight walking</b><span>Dynamic loading events</span></div>
+        </div>
+
+        <div class="subhead reveal"><h3>Five insole models + an end reference</h3><span class="fine">Three planned rounds: R01 exploratory · R02/R03 pre-registered</span></div>
+        <div class="insole-row">
+          <div class="insole reveal"><span class="code">L0</span><span>Flat original — start reference</span></div>
+          <div class="insole reveal"><span class="code">S</span><span>Standard</span></div>
+          <div class="insole reveal"><span class="code">A17</span><span>17-RMB insole</span></div>
+          <div class="insole reveal"><span class="code">H</span><span>3.5-cm high-arch</span></div>
+          <div class="insole reveal"><span class="code">A07</span><span>7-RMB insole</span></div>
+          <div class="insole ref reveal"><span class="code">L1</span><span>Flat insole retested — end reference</span></div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============================== LINKPOD 3D CONCEPT MODEL ============================== -->
+    <section class="section night" id="model3d">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="kicker"><span class="num">03</span> Concept model</p>
+            <h2 class="h2">LinkPod: the kit,<br>taken apart.</h2>
+          </div>
+          <div>
+            <p class="lead">LinkPod is the team's engineering concept model for the clinic verification kit (to build): a heel module that reads the 18-channel ES-18P film through a 16-pin flex link. Play the 20-second assembly, explode its seven layers, or orbit it yourself.</p>
+            <div class="chips" style="margin-top:16px"><span class="chip chip--build">Concept · to build</span><span class="chip chip--future">Not production CAD</span><span class="chip chip--no">Not measured data</span></div>
+          </div>
+        </div>
+
+        <div class="viewer reveal" id="linkpod-viewer">
+          <img class="viewer-poster" src="assets/linkpod-poster.jpg" alt="LinkPod concept model in its seven-layer exploded view: top shell, seal, PCB, battery, interface, cushion and load frame."  width="1600" height="900">
+          <button class="viewer-play" type="button" data-src="linkpod/index.html">
+            <span class="viewer-play-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span>
+            <span>Launch interactive 3D model</span>
+            <small>About 2.5 MB · sound off by default</small>
+          </button>
+        </div>
+        <p class="fine reveal" style="margin-top:12px">Original models and animation created for this project. If the viewer does not start, open it <a href="linkpod/index.html" target="_blank" rel="noopener">in a new tab</a>. The 3D viewer needs the site to be served over HTTP/HTTPS, not opened as a local file.</p>
+
+        <div class="layers7 reveal" aria-label="The seven layers of the LinkPod concept">
+          <div><b>1</b>Top shell</div>
+          <div><b>2</b>Seal</div>
+          <div><b>3</b>PCB</div>
+          <div><b>4</b>Battery</div>
+          <div><b>5</b>Interface</div>
+          <div><b>6</b>Cushion</div>
+          <div><b>7</b>Load frame</div>
+        </div>
+
+        <div class="grid-4" style="margin-top:20px">
+          <div class="card reveal"><p class="kicker" style="margin-bottom:8px">Sensor</p><p>ES-18P film, 18 points per foot (concept layout), commercial sensor.</p></div>
+          <div class="card reveal"><p class="kicker" style="margin-bottom:8px">Link</p><p>35 × 29 mm heel adapter, 16-pin FPC to the LinkPod.</p></div>
+          <div class="card reveal"><p class="kicker" style="margin-bottom:8px">Module</p><p>ESP32-S3 edge node; concept envelope 42 × 38 × 11 mm.</p></div>
+          <div class="card reveal"><p class="kicker" style="margin-bottom:8px">Reference</p><p>Shown on a neutral size-42 reference shoe.</p></div>
+        </div>
+        <p class="fine reveal" style="margin-top:14px">An engineering concept, not production-ready CAD or a validated manufacturing design. The kit, software and sample report are not built; R01 used the commercial ES-18P and a manual protocol.</p>
+      </div>
+    </section>
+
+    <!-- ============================== EVIDENCE ============================== -->
+    <section class="section" id="evidence">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="kicker"><span class="num">04</span> R01 evidence</p>
+            <h2 class="h2">The result is not<br>one ranking.</h2>
+          </div>
+          <div>
+            <p class="lead">One adult wearer (P01). Five insoles. Six installations. Five activities. This is why a single score is unsafe.</p>
+            <div class="chips" style="margin-top:16px"><span class="chip chip--explore">Exploratory · single subject</span><span class="chip chip--no">Not a clinical result</span></div>
+          </div>
+        </div>
+
+        <div class="ev-hero reveal">
+          <div class="stat"><b>30</b><span>ES-18P files</span></div>
+          <div class="stat"><b>92,251</b><span>Rows recorded</span></div>
+          <div class="stat"><b>45,234</b><span>Paired frames after excluding the duplicated A17_S/H_S seated record (891 pairs)</span></div>
+          <div class="stat"><b>1,381</b><span>Single-foot loading events kept in the R01 walking analysis</span></div>
+        </div>
+        <p class="fine reveal">46,125 paired frames before exclusion; raw 45,234.5, reported 45,234. Typical peak = median of the highest single-channel reading per loading event (device units). R02/R03 pre-register P5/P95. Source <a class="ref" href="#ref-2">[2]</a>.</p>
+
+        <article class="finding reveal">
+          <div>
+            <span class="fnum">FINDING 01</span>
+            <h3>Comfort, support and load chose three different winners.</h3>
+            <p>Ask the wearer and ask the sensor, and you get different answers. A17 had the lowest typical peak, yet its comfort only equalled the original flat insole (6).</p>
+          </div>
+          <div class="winners">
+            <div class="winner"><small>Comfort</small><b>S</b><span>Scored 7 — the most comfortable</span></div>
+            <div class="winner"><small>Support</small><b>A07</b><span>Scored 6 — the most supportive</span></div>
+            <div class="winner"><small>Lowest typical peak</small><b>A17</b><span>9,688 left · 9,895 right (device units)</span></div>
+          </div>
+        </article>
+
+        <article class="finding reveal">
+          <div>
+            <span class="fnum">FINDING 02</span>
+            <h3>The reference itself moved.</h3>
+            <p>The same flat insole, measured at the start (L0) and end (L1) of the session, did not read the same. Any comparison depends on which reference you use.</p>
+            <div class="drift-pair" style="margin-top:18px"><span class="from">12,838</span><span class="arrow">→</span><span class="to">14,369</span><span class="badge">+11.9% L</span></div>
+            <div class="drift-pair" style="margin-top:8px"><span class="from">11,330.5</span><span class="arrow">→</span><span class="to">12,250</span><span class="badge">+8.1% R</span></div>
+          </div>
+          <div class="chart" role="group" aria-labelledby="chB-t">
+            <p class="chart-title" id="chB-t">Typical walking peak, device units</p>
+            <div class="legend"><span><i class="l"></i>Left foot</span><span><i class="r"></i>Right foot</span></div>
+            <div class="hbars">
+              <div class="hbar pair hit" tabindex="0" data-tip="L0 (start reference): left 12,838 · right 11,330.5">
+                <span class="lbl">L0 · start</span><span class="track"><span class="fill l" style="--w:85.6%"></span><span class="fill r" style="--w:75.5%"></span></span><span class="val">12,838<br>11,330.5</span>
+              </div>
+              <div class="hbar pair hit" tabindex="0" data-tip="L1 (end reference): left 14,369 (+11.9%) · right 12,250 (+8.1%)">
+                <span class="lbl">L1 · end</span><span class="track"><span class="fill l" style="--w:95.8%"></span><span class="fill r" style="--w:81.7%"></span></span><span class="val">14,369<br>12,250</span>
+              </div>
+              <div class="hbar pair hit" tabindex="0" data-tip="A17: left 9,688 · right 9,895 — lowest typical peak">
+                <span class="lbl">A17</span><span class="track"><span class="fill l" style="--w:64.6%"></span><span class="fill r" style="--w:66%"></span></span><span class="val">9,688<br>9,895</span>
+              </div>
+            </div>
+            <p class="fine" style="margin-top:10px">Scale 0–15,000. One adult, exploratory.</p>
+          </div>
+        </article>
+
+        <article class="finding reveal">
+          <div>
+            <span class="fnum">FINDING 03</span>
+            <h3>Change the reference, and the same insole reverses direction.</h3>
+            <p>A07 looked slightly <em>worse</em> than the start reference, and clearly <em>better</em> than the end reference. A17 was lower against the L0/L1 average, on both feet.</p>
+          </div>
+          <div class="chart" role="group" aria-labelledby="chC-t">
+            <p class="chart-title" id="chC-t">Change in typical peak versus reference</p>
+            <div class="legend"><span><i class="l"></i>Left foot</span><span><i class="r"></i>Right foot</span></div>
+            <p class="dgroup-label">A07 vs L0 (start)</p>
+            <div class="dbars">
+              <div class="dbar hit" tabindex="0" data-tip="A07 vs L0, left: +0.2%"><span class="lbl">Left</span><span class="track"><span class="fill pos l" style="--w:0.6%"></span></span><span class="val">+0.2%</span></div>
+              <div class="dbar hit" tabindex="0" data-tip="A07 vs L0, right: +1.7%"><span class="lbl">Right</span><span class="track"><span class="fill pos r" style="--w:2.8%"></span></span><span class="val">+1.7%</span></div>
+            </div>
+            <p class="dgroup-label">A07 vs L1 (end)</p>
+            <div class="dbars">
+              <div class="dbar hit" tabindex="0" data-tip="A07 vs L1, left: −10.5%"><span class="lbl">Left</span><span class="track"><span class="fill neg l" style="--w:17.5%"></span></span><span class="val">−10.5%</span></div>
+              <div class="dbar hit" tabindex="0" data-tip="A07 vs L1, right: −6.0%"><span class="lbl">Right</span><span class="track"><span class="fill neg r" style="--w:10%"></span></span><span class="val">−6.0%</span></div>
+            </div>
+            <p class="dgroup-label">A17 vs L0/L1 average</p>
+            <div class="dbars">
+              <div class="dbar hit" tabindex="0" data-tip="A17 vs L0/L1 average, left: −28.8%"><span class="lbl">Left</span><span class="track"><span class="fill neg l" style="--w:48%"></span></span><span class="val">−28.8%</span></div>
+              <div class="dbar hit" tabindex="0" data-tip="A17 vs L0/L1 average, right: −16.1%"><span class="lbl">Right</span><span class="track"><span class="fill neg r" style="--w:26.8%"></span></span><span class="val">−16.1%</span></div>
+            </div>
+            <div class="d-axis"><span></span><span><span>−30%</span><span>0</span><span>+30%</span></span><span></span></div>
+          </div>
+        </article>
+
+        <article class="finding reveal">
+          <div>
+            <span class="fnum">FINDING 04</span>
+            <h3>One drifting channel can reverse a regional claim.</h3>
+            <p>A right-foot drift on channel p04 lowered its event-peak median from 960.5 to 96. Under the provisional mapping, A17's right-midfoot change moved from +32.3% to −4.0% — so we <strong>withdrew the region claim</strong>. This is why p04 QC is part of the protocol.</p>
+          </div>
+          <div class="card" style="box-shadow:none">
+            <p class="kicker" style="margin-bottom:12px">Right foot · channel p04</p>
+            <div class="drift-pair"><span class="from">960.5</span><span class="arrow">→</span><span class="to">96</span><span class="badge">sensor drift</span></div>
+            <p class="kicker" style="margin:24px 0 12px">A17 right midfoot (provisional mapping)</p>
+            <div class="drift-pair"><span class="from withdrawn">+32.3%</span><span class="arrow">→</span><span class="to">−4.0%</span><span class="badge">claim withdrawn</span></div>
+          </div>
+        </article>
+
+        <article class="finding reveal">
+          <div>
+            <span class="fnum">FINDING 05 · NEW IN VERSION H</span>
+            <h3>Load symmetry adds a fourth view — and it disagrees too.</h3>
+            <p>A new LoadSense reanalysis of R01 compared left/right load. On walking mean, H was closest (+0.7%), S next (−2.5%), A17 +5.7%. A17 had the lowest peak and was most symmetric on walking peak and standing mean. S had the lowest standing top-three. A07 had the highest support but higher mean asymmetry <a class="ref" href="#ref-23">[23]</a>.</p>
+            <div class="chips"><span class="chip chip--explore">Exploratory · one adult</span><span class="chip chip--future">No test–retest / MDC yet</span></div>
+          </div>
+          <div class="chart" role="group" aria-labelledby="chD-t">
+            <p class="chart-title" id="chD-t">Walking mean left/right asymmetry</p>
+            <p class="chart-sub">Closer to 0 = more symmetric. Signed values as reported in [23].</p>
+            <div class="dbars">
+              <div class="dbar hit" tabindex="0" data-tip="H (3.5-cm high-arch): +0.7% — closest to symmetric on walking mean"><span class="lbl">H</span><span class="track"><span class="fill pos n" style="--w:4.4%;background:var(--signal)"></span></span><span class="val">+0.7%</span></div>
+              <div class="dbar hit" tabindex="0" data-tip="S (standard): −2.5% — next closest"><span class="lbl">S</span><span class="track"><span class="fill neg n" style="--w:15.6%"></span></span><span class="val">−2.5%</span></div>
+              <div class="dbar hit" tabindex="0" data-tip="A17 (17-RMB): +5.7%"><span class="lbl">A17</span><span class="track"><span class="fill pos n" style="--w:35.6%"></span></span><span class="val">+5.7%</span></div>
+            </div>
+            <div class="d-axis"><span></span><span><span>−8%</span><span>0</span><span>+8%</span></span><span></span></div>
+            <table class="data-table" style="margin-top:22px">
+              <thead><tr><th>Symmetry view</th><th>Best in R01</th></tr></thead>
+              <tbody>
+                <tr><td>Walking mean</td><td>H (+0.7%), then S (−2.5%)</td></tr>
+                <tr><td>Walking peak</td><td>A17 — lowest and most symmetric</td></tr>
+                <tr><td>Standing mean</td><td>A17 — most symmetric</td></tr>
+                <tr><td>Standing top-three of 18</td><td>S — lowest</td></tr>
+                <tr><td>Support (wearer)</td><td>A07 — highest, but higher mean asymmetry</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============================== PROTOCOL & REPORT ============================== -->
+    <section class="section night" id="protocol">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="kicker"><span class="num">05</span> Protocol &amp; report</p>
+            <h2 class="h2">A judgment layer that knows<br>when the data <em style="font-style:italic;color:var(--signal-bright)">cannot decide.</em></h2>
+          </div>
+          <p class="lead">The novelty is the protocol and its judgment layer. The proposed output is a clinic report, not a dashboard. It separates load (sensor) from comfort and support (patient).</p>
+        </div>
+
+        <div class="report-wrap">
+          <div class="reveal">
+            <!-- Concept illustration of the proposed report: structure only, no values, no patient data. -->
+            <div class="report" role="img" aria-label="Concept illustration of the proposed clinic report. Structure only; not built; no patient data.">
+              <div class="report-top">
+                <span class="t">StepStride · Clinic verification report</span>
+                <span class="chip chip--build">Concept · to build</span>
+              </div>
+              <div class="report-body">
+                <div class="report-meta">
+                  <div><small>Protocol</small>v1.1 as amended by v1.2</div>
+                  <div><small>Reference</small>Start + end (L0 / L1)</div>
+                  <div><small>Conditions</small>Z · F · S · T · W</div>
+                </div>
+                <div class="verdicts">
+                  <div class="verdict pass">
+                    <b><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="currentColor"/><path d="M6 10.5l2.6 2.6L14 7.5" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Pass</b>
+                    Repeated change in the pre-registered direction.
+                  </div>
+                  <div class="verdict fail">
+                    <b><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="currentColor"/><path d="M7 7l6 6M13 7l-6 6" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>Fail</b>
+                    The insole does not meet the rule.
+                  </div>
+                  <div class="verdict und">
+                    <b><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="currentColor"/><path d="M8 8a2 2 0 1 1 2.6 1.9c-.4.2-.6.5-.6.9v.7" stroke="#fff" stroke-width="1.8" fill="none" stroke-linecap="round"/><circle cx="10" cy="14.3" r="1.1" fill="#fff"/></svg>Cannot decide</b>
+                    Said out loud, not hidden.
+                  </div>
+                </div>
+                <div class="flags" aria-label="Quality flags">
+                  <div class="flag"><span class="dot"></span>Direction uncertainty<em>flag</em></div>
+                  <div class="flag"><span class="dot"></span>Reference drift (L0 → L1)<em>flag</em></div>
+                  <div class="flag"><span class="dot"></span>Sensor drift (e.g. p04 QC)<em>flag</em></div>
+                  <div class="flag"><span class="dot"></span>Invalid trial<em>flag</em></div>
+                </div>
+                <div class="split">
+                  <div><small>Load · sensor</small>Walking hotspots, standing spread, left/right symmetry</div>
+                  <div><small>Comfort &amp; support · patient</small>Reported separately, never merged into one score</div>
+                </div>
+              </div>
+              <div class="report-foot">Concept illustration of the proposed report. The kit, software and sample report are not built. No patient data.</div>
+            </div>
+          </div>
+
+          <div class="reveal">
+            <ul class="rule-list">
+              <li><small>Primary question</small><p>Can A17 repeatedly lower walking hotspots?</p></li>
+              <li><small>Secondary question</small><p>Does S spread standing pressure?</p></li>
+              <li><small>Thresholds</small><p>Low threshold <span class="formula">P5 + 0.23 × (P95 − P5)</span> and the 0.55 high-threshold rule as specified in v1.1; standing top-three-of-18 ratio.</p></li>
+              <li><small>Decision rule</small><p>A repeated decrease is claimed only if <strong>three rounds move the same direction, on both feet,</strong> with at least two rounds per foot exceeding the flat-insole baseline fluctuation.</p></li>
+              <li><small>Sign-off</small><p>R02/R03 use v1.1 as amended by v1.2. Team/coach sign-off required. Data not collected.</p></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== IMPACT & STATUS ============================== -->
+    <section class="section section--white" id="status">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="kicker"><span class="num">06</span> Impact &amp; progress</p>
+            <h2 class="h2">One high-cost decision,<br>made measurable.</h2>
+          </div>
+          <p class="lead">For a patient, the alternative is an expensive custom insole that may need rework. For a clinic, a wrong fit costs trust and returns. The protocol turns that decision into a measured, repeatable one. The R01 evidence is a single-subject, exploratory method test; it does not prove clinical benefit.</p>
+        </div>
+
+        <div class="board">
+          <div class="board-col done reveal">
+            <h3><span class="chip chip--done">Done</span></h3>
+            <ul>
+              <li><strong>Three-platform user study</strong> — 1,027 Xiaohongshu, 923 Reddit, 721 X A-class authors; coded solutions, results, failure reasons, unmet needs <a class="ref" href="#ref-1">[1]</a></li>
+              <li><strong>R01 measurement</strong> — 30 files, five insoles, six installations, five activities, one adult (P01) <a class="ref" href="#ref-2">[2]</a></li>
+              <li><strong>LoadSense reanalysis</strong> — walking/standing load symmetry, standing top-three-of-18 <a class="ref" href="#ref-23">[23]</a></li>
+              <li><strong>Protocol v1.1 + v1.2 correction</strong> — layer-order error found and disclosed <a class="ref" href="#ref-17">[17]</a></li>
+              <li><strong>Prior-art search</strong> — 12 closest alternatives <a class="ref" href="#ref-16">[16]</a></li>
+              <li><strong>Early commercial use</strong> — two clinics (Shenzhen, Qinghai) expressed strong interest; 4–5 gym users used a shared demo for strength-training load analysis and paid deposits (records to attach); some saw a load pattern and decided to get insoles; some used it for a pre/post 3D insole check</li>
+              <li><strong>Replacement-timing need</strong> — two existing clinic 3D-insole wearers; a technically feasible arch-load deformation signal identified, not yet validated</li>
+            </ul>
+          </div>
+          <div class="board-col next reveal">
+            <h3><span class="chip chip--build">Next</span></h3>
+            <ul>
+              <li>Team/coach sign-off, then R02 and R03 rounds</li>
+              <li>Build the clinic verification kit, software and sample report</li>
+              <li>Four-week, five-to-ten-patient pilot in two interested clinics, with a 3D-printing/orthotics partner — the next gate</li>
+              <li>Test the clinic-paid model alongside the wearer-paid 99-RMB comparison</li>
+              <li>Xiangyuan will explore sensor + 3D integration</li>
+              <li>Pilot measures: valid-report rate, reference drift, share of uncertain cases, clinician decision change, insole adjustment rate, verified-fit rate, patient-reported fit; LSI — not disease outcomes</li>
+            </ul>
+          </div>
+          <div class="board-col notyet reveal">
+            <h3><span class="chip chip--no">Does not exist yet</span></h3>
+            <ul>
+              <li>R02/R03 data</li>
+              <li>Validated 3D-printed insole product</li>
+              <li>Delivery of the 4–5 deposited sensor units</li>
+              <li>Replacement-timing model; strength-training validation</li>
+              <li>Formal patient pilot or clinical outcomes</li>
+              <li>EMG/IMU data</li>
+              <li>Verification kit, software or sample report</li>
+              <li>Signed LOI, clinic or 3D-printing partner</li>
+              <li>Clinic payment or clinic-paid transaction</li>
+              <li>Adopted standard, per-insole revenue or benchmark data</li>
+              <li>Test–retest / MDC for symmetry</li>
+            </ul>
+          </div>
+        </div>
+
+        <article class="ethics reveal">
+          <div>
+            <p class="kicker" style="margin-bottom:10px">Ethics · data protection · regulatory status</p>
+            <h3 class="h3">A research and feasibility output — not a diagnosis.</h3>
+          </div>
+          <ul>
+            <li>R01 used one adult; the social study used public posts.</li>
+            <li>The planned 5–10-patient pilot will use clinic consent and ethics review.</li>
+            <li>No patient-identifiable data will be shared.</li>
+            <li>The clinic report is not a diagnosis or medical-device claim. Before clinical use, a regulatory classification (e.g. NMPA / software as a medical device) would be assessed.</li>
+          </ul>
+        </article>
+
+        <div class="subhead reveal"><h3>Timeline</h3><span class="fine">Dates from the H4 data pack</span></div>
+        <ol class="timeline reveal">
+          <li><span class="when">2026-12-14</span><span class="node"></span><div><b>Three-platform data pack</b><span>Xiaohongshu, Reddit, X · A/B/C/D coding, raw links, AI-cross-check records</span></div></li>
+          <li><span class="when">2026-12-16</span><span class="node"></span><div><b>R01 data &amp; report</b><span>Single-session measurement, one adult wearer</span></div></li>
+          <li><span class="when">2026-12-17</span><span class="node"></span><div><b>Project description summary</b><span>1,381 walking loads documented</span></div></li>
+          <li><span class="when">2026-12-18</span><span class="node"></span><div><b>Protocol v1.1 + v1.2 correction · LoadSense reanalysis · prior-art search</b><span>R02/R03 pre-registered; layer order corrected</span></div></li>
+          <li><span class="when">Early use</span><span class="node"></span><div><b>Shared demo → 4–5 paid gym deposits</b><span>Strength-training load analysis; deposits are customer funds, not revenue; units not delivered</span></div></li>
+          <li><span class="when">Next</span><span class="node next"></span><div><b>R02 / R03 rounds</b><span>Pre-registered protocol, three-round decision rule</span></div></li>
+          <li><span class="when">Next</span><span class="node next"></span><div><b>Four-week clinic pilot</b><span>Five to ten patients in two clinics · LSI, valid report, clinician decision, patient-reported fit — not disease outcomes</span></div></li>
+          <li><span class="when">Future</span><span class="node future"></span><div><b>Replacement monitoring</b><span>Validate the arch-load deformation signal before any claim</span></div></li>
+          <li><span class="when">Vision</span><span class="node future"></span><div><b>Musculoskeletal load intelligence for rehab</b><span>Per-insole verified-fit fee, replacement monitoring and benchmark data — future, not the base case</span></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============================== MARKET & COMPETITION ============================== -->
+    <section class="section" id="market">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="kicker"><span class="num">07</span> Market &amp; competition</p>
+            <h2 class="h2">Start with fit —<br>and when to replace.</h2>
+          </div>
+          <p class="lead">We do not claim the whole foot-care market. The first market is the custom-insole decision and replacement timing. Clinics are the professional channel; gym/strength-training users are an early consumer channel.</p>
+        </div>
+
+        <div class="market-tiles">
+          <article class="card reveal"><span class="chip chip--future">Forecast</span><div class="stat"><b>$4.06B</b><span>Global foot orthotic insole market, 2025 <a class="ref" href="#ref-6">[6]</a></span></div></article>
+          <article class="card reveal"><span class="chip chip--future">Forecast</span><div class="stat"><b>$7.30B</b><span>By 2033 — 7.7% CAGR <a class="ref" href="#ref-6">[6]</a></span></div></article>
+          <article class="card reveal"><span class="chip chip--future">Forecast</span><div class="stat"><b>~$437M</b><span>3D-printed custom insoles by 2032 — 12.3% CAGR <a class="ref" href="#ref-7">[7]</a></span></div></article>
+          <article class="card reveal"><span class="chip chip--future">Context</span><div class="stat"><b>¥107.2B</b><span>China rehab devices, 2025 (+17.4%) <a class="ref" href="#ref-22">[22]</a></span></div></article>
+          <article class="card reveal payer"><span class="chip chip--done">Payer precedent</span><div class="stat"><b>€54.21</b><span>Germany's AOK fee schedule reimburses plantar pressure measurement per foot/case <a class="ref" href="#ref-24">[24]</a>. China reimbursement is not established.</span></div></article>
+        </div>
+        <p class="fine reveal" style="margin-top:14px">Forecasts, not evidence of buyer demand. Remote cardiac-rehab patients valued wearable monitoring at CNY 49/month <a class="ref" href="#ref-21">[21]</a> — a remote-rehab willingness-to-pay signal, not our price.</p>
+
+        <div class="roles roles--4">
+          <div class="role reveal"><small>Target buyer / payer</small><h3>The clinic</h3><p>Two interested clinics (Shenzhen, Qinghai). Values fewer returns, less rework and less lost trust.</p><span class="chip chip--hyp">Hypothesis</span></div>
+          <div class="role reveal"><small>Early consumer channel</small><h3>Gym / strength-training users</h3><p>4–5 paid deposits after a shared demo; units not delivered.</p><span class="chip chip--hyp">Early use</span></div>
+          <div class="role reveal"><small>End user</small><h3>The patient / 3D-insole wearer</h3><p>Values a verified fit — and, for existing wearers, knowing when to replace.</p><span class="chip chip--hyp">Hypothesis</span></div>
+          <div class="role reveal"><small>Manufacturing / QA partner</small><h3>3D-printing / orthotics lab</h3><p>Gets a clear specification for the next print. Scale customers (labs, brands) have no interviews or LOIs yet.</p><span class="chip chip--future">Not confirmed</span></div>
+        </div>
+
+        <div class="subhead reveal"><h3>Competition</h3><span class="fine">Prior-art search: 12 closest alternatives <a class="ref" href="#ref-16">[16]</a></span></div>
+        <div class="comp-table-wrap reveal">
+          <table class="comp-table">
+            <thead><tr><th>Category</th><th>What it does</th><th>What it is not</th></tr></thead>
+            <tbody>
+              <tr><th>In-shoe pressure systems<small>Pedar, F-Scan, Moticon, XSENSOR</small></th><td>Measure pressure; F-Scan can compare pre/post orthotic conditions.</td><td>Research/clinic tools — not an independent per-finished-insole QA/decision layer.</td></tr>
+              <tr><th>Sensor insoles<small>Orpyx, FeetMe, Nurvv</small></th><td>Instrumented insoles for monitoring.</td><td>Not an independent verdict on a finished custom insole.</td></tr>
+              <tr><th>Retail scan / gait analysis<small>ARIONHUB, Fleet Feet/Aetrex</small></th><td>Show shape or gait.</td><td>Not the finished insole in the patient's own shoe under load.</td></tr>
+              <tr><th>3D-printing labs<small>Materialise</small></th><td>Manufacture custom insoles.</td><td>Potential partners — not independent verification.</td></tr>
+              <tr><th>Product / practitioner seals<small>APMA, ABC</small></th><td>Certify products or practitioners.</td><td>No widely recognized independent per-insole "verified-fit" standard found.</td></tr>
+              <tr><th>Digital MSK rehab<small>Hinge Health, Sword Health, Kaia</small></th><td>Adjacent rehab platforms.</td><td>To our knowledge, do not verify the finished custom insole.</td></tr>
+              <tr><th>Replacement timing<small>Existing 3D-insole wearers</small></th><td>Two clinic 3D-insole wearers need replacement timing.</td><td>Our prior-art search found no widely recognized independent replacement-timing standard.</td></tr>
+              <tr><th>Gym / strength-training load<small>Adjacent consumer use</small></th><td>A shared demo converted to 4–5 paid deposits.</td><td>Not validated for strength training yet.</td></tr>
+              <tr class="us"><th>StepStride<small>Proposed</small></th><td>Pre-registered R02/R03 protocol, start/end reference, uncertainty and p04 drift flags, no-commission position, proposed clinic network.</td><td>Not a formal certification. Not an insole brand. One wearer; no validated 3D-printed insole product, no formal patient pilot, no clinical outcomes, no signed clinic, no confirmed lab partner, no kit/software/sample report.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="fine reveal" style="margin-top:12px">We do not claim that no one measures in-shoe pressure, and we make no "first" or "only" claims.</p>
+
+        <p class="pullquote reveal">If a scan is a photograph, <em>we are the test drive.</em></p>
+        <p class="muted reveal">The proposed report says pass, fail or cannot be decided under the protocol.</p>
+      </div>
+    </section>
+
+    <!-- ============================== MODEL / GTM / FUNDING ============================== -->
+    <section class="section night" id="model">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="kicker"><span class="num">08</span> Business model &amp; go-to-market</p>
+            <h2 class="h2">No insole commission.<br>A pilot plan, not a P&amp;L.</h2>
+          </div>
+          <p class="lead">No clinic or 3D-printing partner is signed, and no per-insole revenue, benchmark data, adopted standard or clinic payment has been booked. Gym deposits are customer funds, not recognized revenue.</p>
+        </div>
+
+        <div class="now-next reveal">
+          <div>
+            <span class="chip chip--done">Current plan</span>
+            <h3>Wearer-paid comparison</h3>
+            <p class="price-big">99<small>RMB · test price</small></p>
+            <p style="margin-top:14px">No clinic payment, partner or WTP data.</p>
+            <p style="margin-top:10px"><strong style="color:#fff">+ 4–5 gym deposits</strong> after a shared demo for strength-training load analysis. Units not delivered; deposits are not revenue.</p>
+          </div>
+          <div>
+            <span class="chip chip--build">To test</span>
+            <h3>Clinic-paid kit</h3>
+            <ul>
+              <li>Clinic pays per verification or by subscription</li>
+              <li>Patient buys the custom insole from the clinic/lab</li>
+              <li>No insole commission</li>
+              <li>800–3,000-RMB consumer price signal <a class="ref" href="#ref-13">[13]</a> — not a measured clinic cost</li>
+              <li>Custom pairs sell for USD 200–800 and reimbursement is limited <a class="ref" href="#ref-25">[25]</a> — so a self-pay verification must show value</li>
+            </ul>
+          </div>
+          <div>
+            <span class="chip chip--future">Future · not base case</span>
+            <h3>Scale vision</h3>
+            <ul>
+              <li>Per-insole verified-fit fee</li>
+              <li>Replacement monitoring</li>
+              <li>Benchmark data</li>
+              <li>Proposed "Verified Fit" mark (trademark to be filed)</li>
+              <li>MSK load intelligence for rehab</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="subhead reveal"><h3>Go-to-market</h3><span class="fine" style="color:var(--night-muted)">Founder-led · no direct-to-consumer ads</span></div>
+        <div class="grid-4">
+          <div class="card reveal"><p class="kicker" style="margin-bottom:10px"><span class="num">1</span> Start</p><p>One gym/wellness site and two Shenzhen/Qinghai rehab/orthotics clinics that expressed interest (no LOI yet).</p></div>
+          <div class="card reveal"><p class="kicker" style="margin-bottom:10px"><span class="num">2</span> Train</p><p>Clinic staff use the clinic kit (to build). The clinic refers the patient.</p></div>
+          <div class="card reveal"><p class="kicker" style="margin-bottom:10px"><span class="num">3</span> Verify</p><p>The clinic or its 3D-printing/orthotics partner makes or adjusts the insole; we collect protocol data, clinic feedback and patient-reported fit.</p></div>
+          <div class="card reveal"><p class="kicker" style="margin-bottom:10px"><span class="num">4</span> Measure</p><p>The four-week, 5–10-patient pilot measures LSI, valid report, clinician decision and patient-reported fit — no clinical outcomes.</p></div>
+        </div>
+
+        <div class="budget">
+          <div class="reveal">
+            <p class="kicker">First pilot budget</p>
+            <p class="price-big">4,700<small>RMB</small></p>
+            <p class="muted" style="margin-top:14px">Funded by school maker funds and family support. No external capital raised; grants not counted as booked. No large hardware purchase before a clinic says the report changes its decision.</p>
+          </div>
+          <div class="reveal">
+            <div class="stackbar" role="img" aria-label="Budget split: sensor device 1,500; repeat-test device 1,500; participant fees 900; clinic training and materials 600; contingency 200.">
+              <span class="hit" tabindex="0" data-tip="Sensor device · 1,500 RMB" style="flex:1500;background:#2f6bff"></span>
+              <span class="hit" tabindex="0" data-tip="Repeat-test device · 1,500 RMB" style="flex:1500;background:#5b8bff"></span>
+              <span class="hit" tabindex="0" data-tip="Participant fees · 900 RMB" style="flex:900;background:#8fb0ff"></span>
+              <span class="hit" tabindex="0" data-tip="Clinic training / materials · 600 RMB" style="flex:600;background:#bccfff"></span>
+              <span class="hit" tabindex="0" data-tip="Contingency · 200 RMB" style="flex:200;background:#e1e9ff"></span>
+            </div>
+            <table class="data-table">
+              <tbody>
+                <tr><td><i style="display:inline-block;width:10px;height:10px;border-radius:3px;background:#2f6bff;margin-right:8px"></i>Sensor device</td><td class="n">1,500</td></tr>
+                <tr><td><i style="display:inline-block;width:10px;height:10px;border-radius:3px;background:#5b8bff;margin-right:8px"></i>Repeat-test device</td><td class="n">1,500</td></tr>
+                <tr><td><i style="display:inline-block;width:10px;height:10px;border-radius:3px;background:#8fb0ff;margin-right:8px"></i>Participant fees</td><td class="n">900</td></tr>
+                <tr><td><i style="display:inline-block;width:10px;height:10px;border-radius:3px;background:#bccfff;margin-right:8px"></i>Clinic training / materials</td><td class="n">600</td></tr>
+                <tr><td><i style="display:inline-block;width:10px;height:10px;border-radius:3px;background:#e1e9ff;margin-right:8px"></i>Contingency</td><td class="n">200</td></tr>
+              </tbody>
+            </table>
+            <p class="fine" style="margin-top:12px">The 3D-printing/orthotics partner is not confirmed. If no partner, and if available, we would use the clinic's existing custom insoles for a verification-only pilot. Per-insole fee and benchmark data layers are not in this budget.</p>
+          </div>
+        </div>
+
+        <div class="subhead reveal"><h3>Key metrics</h3></div>
+        <div class="metric-list reveal">
+          <span>Clinic LOIs</span><span>5–10-patient pilot</span><span>Valid-report rate</span><span>Left/right load symmetry</span><span>Clinician decision change</span><span>Replacement-timing signal</span><span>4–5 paid gym deposits</span><span>Units undelivered</span><span>Clinic WTP</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== LEAN CANVAS ============================== -->
+    <section class="section section--paper2" id="canvas">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="kicker"><span class="num">09</span> Lean Canvas</p>
+            <h2 class="h2">The whole model<br>on one page.</h2>
+          </div>
+          <p class="lead">Every block as written in the final Lean Canvas. The current test is wearer-paid 99 RMB plus 4–5 gym deposits; the clinic-paid model is to be tested.</p>
+        </div>
+
+        <div class="canvas reveal">
+          <div class="cv cv-p"><small><b>1</b> Problem</small><p>Clinics, gyms and 3D-insole wearers lack a load record: a scan shows shape, not whether an insole still fits, when to replace it, or how load is distributed in strength training.</p></div>
+          <div class="cv cv-a"><small><b>2</b> Existing alternatives</small><p>Scans, pressure plates, in-shoe research systems, gait labs and insole-brand fitting; we found none that gives an independent per-finished-insole decision or replacement-timing record.</p></div>
+          <div class="cv cv-s"><small><b>3</b> Solution</small><p>LoadSense: one load record for fit verification, a proposed replacement-timing signal from arch-load deformation, and strength-training load analysis; sensorized insole + clinic protocol/report (to build); custom/3D insole is the intervention.</p></div>
+          <div class="cv cv-m"><small><b>4</b> Key metrics</small><p>Clinic LOIs; 5–10-patient pilot; valid-report rate; left/right load symmetry; clinician decision change; replacement-timing signal; 4–5 paid gym deposits; units undelivered; clinic WTP.</p></div>
+          <div class="cv cv-u uvp"><small><b>5</b> Unique value proposition</small><p>Load symmetry, not just a scan: verify fit, flag replacement timing, and see training load; no insole commission.</p></div>
+          <div class="cv cv-h hi"><small><b style="color:var(--signal-bright)">6</b> High-level concept</small><p>Load symmetry, not just a scan.</p></div>
+          <div class="cv cv-v"><small><b>7</b> Sustainable advantage</small><p>The sensor is commercial; our defensibility is the protocol, reference/exception cases, p04 QC, clinic and gym relationships, 4–5 paid deposits and a proposed replacement-timing dataset.</p></div>
+          <div class="cv cv-n"><small><b>8</b> Channels</small><p>Founder-led direct sales to two interested clinics and a gym/wellness site; clinic staff use the kit (to build); no direct-to-consumer ads; 3D-printing partner is a future gate.</p></div>
+          <div class="cv cv-c"><small><b>9</b> Customer segments</small><p>Two Shenzhen/Qinghai clinics (buyer/payer hypothesis); their 3D-insole wearers; gym/strength-training users (early consumer channel); 3D-printing lab; not all consumers.</p></div>
+          <div class="cv cv-e"><small><b>10</b> Early adopters</small><p>Two existing clinic 3D-insole wearers with a replacement need; 4–5 gym users who paid deposits after a shared demo; two interested clinics.</p></div>
+          <div class="cv cv-x"><small><b>11</b> Cost structure</small><p>Sensor device 1,500; repeat-test device 1,500; participants 900; clinic training/materials 600; contingency 200; 4,700-RMB pilot; no inventory; 3D-printing partner future.</p></div>
+          <div class="cv cv-r"><small><b>12</b> Revenue streams</small><p>Current 99-RMB test; 4–5 gym deposits; clinic-paid kit/subscription (to test); patients buy custom insole via clinic; replacement monitoring future; no insole commission.</p></div>
+        </div>
+        <p class="fine reveal" style="margin-top:14px">Hypotheses until tested. The Innovation Brief carries the current evidence and limitations.</p>
+      </div>
+    </section>
+
+    <!-- ============================== TEAM, STORY, BRAND ============================== -->
+    <section class="section section--white" id="team">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="kicker"><span class="num">10</span> Team &amp; story</p>
+            <h2 class="h2">Two students.<br>A discipline, not a gadget.</h2>
+          </div>
+          <p class="lead">Our special capability is not a new sensor. It is the discipline to pre-register questions, compare start/end references and report uncertainty. Conrad Challenge 2026–27 · Health &amp; Nutrition.</p>
+        </div>
+
+        <div class="mvv reveal">
+          <div><p class="kicker">Mission</p><h3>Give every insole a load record.</h3><p>Verify fit, flag replacement timing and show training load — for clinics, gyms and 3D-insole wearers.</p></div>
+          <div><p class="kicker">Vision</p><h3>Musculoskeletal load intelligence for rehab.</h3><p>Long-term vision, not the current plan. Today we start with fit and replacement timing.</p></div>
+          <div><p class="kicker">Values</p><h3>Pre-register. Compare both references. Report uncertainty.</h3><p>And take no insole commission.</p></div>
+        </div>
+
+        <div class="story">
+          <div class="reveal"><small>01 · FIRST IDEA</small><h4>A self-powered insole</h4><p>Our first concept failed a user test: people did not care about charging.</p></div>
+          <div class="reveal"><small>02 · WHAT WE LEARNED</small><h4>They cared about fit</h4><p>The three-platform study showed the failure is adaptation — support location, shoe fit, new pain, later failure.</p></div>
+          <div class="reveal"><small>03 · NOW</small><h4>One load record</h4><p>Fit verification, a proposed replacement-timing signal and strength-training load analysis — with a report that says when data cannot decide.</p></div>
+        </div>
+
+        <!-- PLACEHOLDER: TEAM PHOTOS. Replace initials with the team photo / portraits (required separately). -->
+        <div class="people">
+          <article class="person reveal"><div class="avatar" aria-hidden="true">K</div><small>User research &amp; data</small><h3>Kevin</h3><p>Built the three-platform study, its coding rules and the exception cases. Co-built the R01 measurement and the R02/R03 protocol.</p></article>
+          <article class="person reveal"><div class="avatar g" aria-hidden="true">G</div><small>Measurement &amp; bench work</small><h3>Gary</h3><p>Ran the ES-18P tests, the sensor-drift review and the new load-symmetry reanalysis. Co-built the R01 measurement and the R02/R03 protocol.</p></article>
+          <article class="person reveal"><div class="avatar c" aria-hidden="true">C</div><small>Coach</small><h3>Clinical framing</h3><p>Our coach guides the clinical framing. The coach only guides; the final text is student-authored.</p></article>
+        </div>
+        <p class="fine" style="margin-top:12px">We have spoken with two clinics (Shenzhen, Qinghai); they expressed interest, with no LOI. 4–5 gym users used a shared demo and paid deposits; units are not delivered. Two clinic 3D-insole wearers need replacement timing. The R01 report/code and keyword term list will be attached.</p>
+
+        <div class="media-grid">
+          <!-- PLACEHOLDER: FINAL VIDEO. Embed the final video here (no autoplay). -->
+          <div class="placeholder reveal" aria-label="Video placeholder">
+            <div><span class="chip chip--future">Placeholder</span><h3>Project video</h3><p class="muted" style="margin-top:8px">The final video will be embedded here. No autoplay. Nothing here is passed off as final.</p></div>
+            <span class="aspect">16:9</span>
+          </div>
+          <!-- PLACEHOLDER: TEAM PHOTO. -->
+          <div class="placeholder reveal" aria-label="Team photo placeholder">
+            <div><span class="chip chip--future">Placeholder</span><h3>Team photo</h3><p class="muted" style="margin-top:8px">To be added. The LinkPod model above is a concept render; other site illustrations are original vector concepts, not photographs of final hardware or measured data.</p></div>
+            <span class="aspect">Photo</span>
+          </div>
+        </div>
+
+        <div class="brand-grid">
+          <div class="brand-card reveal">
+            <svg class="brand-logo" viewBox="455 590 1138 875" role="img" aria-label="StepStride"><path fill="#ffffff" fill-rule="evenodd" d="M691.5 1161.3C637.4 1154.8 597.5 1129.1 575.6 1086.5C555.4 1047.2 555.7 998.5 576.4 964.5C593.0 937.1 613.4 922.1 669.5 896.1C747.6 859.8 798.8 824.0 905.0 731.5C973.6 671.7 997.7 654.1 1038.4 634.4C1108.9 600.2 1187.3 602.0 1260.5 639.5C1317.4 668.6 1390.0 731.0 1430.7 785.7C1460.4 825.7 1479.6 870.2 1485.6 912.9C1487.8 929.0 1487.1 960.4 1484.1 974.3C1469.5 1041.7 1419.5 1084.0 1350.0 1087.7C1319.9 1089.2 1292.2 1083.4 1239.8 1064.6C1179.7 1043.0 1159.3 1038.3 1122.0 1037.3C1091.6 1036.5 1066.6 1039.9 1035.6 1049.0C1008.3 1057.1 984.1 1067.3 925.6 1095.4C832.4 1140.3 793.8 1154.0 743.7 1160.5C733.0 1161.9 700.3 1162.4 691.5 1161.3ZM731.5 1144.0C779.7 1139.9 826.4 1123.9 912.5 1082.0C979.7 1049.3 1011.9 1036.3 1045.7 1028.0C1107.3 1012.9 1154.6 1016.1 1223.0 1040.0C1298.4 1066.3 1307.2 1068.6 1336.5 1069.7C1428.8 1073.1 1485.2 999.3 1465.5 901.2C1457.6 862.2 1438.3 823.4 1407.4 784.5C1396.2 770.5 1351.5 725.7 1334.5 711.6C1264.9 653.9 1212.2 630.1 1150.0 628.3C1112.5 627.3 1084.9 632.7 1050.8 648.0C1014.4 664.3 986.9 684.1 918.8 743.3C879.9 777.0 871.5 784.1 854.5 798.1C795.8 846.3 746.2 878.8 690.5 905.5C636.5 931.5 625.5 937.7 611.5 950.1C580.9 977.3 570.6 1017.5 583.5 1059.0C602.0 1118.0 658.1 1150.2 731.5 1144.0ZM720.9 1096.9C676.5 1090.4 646.6 1063.4 640.9 1025.0C636.4 993.7 651.6 964.9 684.3 943.0C689.4 939.6 710.1 928.6 730.5 918.6C777.8 895.3 804.9 879.8 835.5 858.6C867.9 836.3 887.4 821.1 931.5 784.0C991.0 733.8 1012.0 718.5 1042.7 703.1C1101.5 673.5 1162.5 670.9 1224.0 695.2C1280.3 717.5 1353.9 777.0 1387.8 827.7C1425.6 884.2 1430.0 946.6 1399.0 988.5C1375.9 1019.7 1335.0 1032.6 1287.3 1023.5C1273.4 1020.9 1253.3 1014.5 1229.4 1005.2C1170.6 982.2 1147.1 976.6 1111.0 976.6C1089.8 976.6 1077.1 978.2 1055.0 983.6C1024.5 991.1 998.9 1001.6 943.2 1029.8C851.8 1075.9 816.6 1089.6 772.8 1096.0C758.8 1098.1 732.0 1098.6 720.9 1096.9ZM771.5 1078.5C809.1 1072.8 842.3 1060.0 920.3 1021.2C974.5 994.2 986.0 988.8 1003.5 981.8C1043.8 965.6 1075.8 958.8 1111.0 958.8C1148.3 958.8 1173.4 964.6 1229.5 986.3C1268.5 1001.3 1284.8 1005.9 1305.8 1008.0C1371.8 1014.6 1413.0 965.5 1399.0 897.0C1389.6 850.7 1354.6 804.4 1293.5 757.0C1204.8 688.4 1121.6 678.1 1038.1 725.6C1015.8 738.3 994.1 754.4 954.5 788.0C863.1 865.3 821.2 893.7 737.5 935.0C697.1 954.9 689.2 959.8 677.0 972.0C640.6 1008.4 658.9 1064.0 711.5 1077.0C728.6 1081.2 750.0 1081.8 771.5 1078.5Z"/><path fill="#2f6bff" fill-rule="evenodd" d="M793.0 1023.9C764.5 1019.2 749.6 989.8 763.7 966.2C773.7 949.5 786.3 941.0 843.5 912.2C892.6 887.5 911.7 874.4 970.5 825.5C1012.3 790.6 1024.1 782.2 1051.1 767.8C1103.0 740.1 1164.9 738.9 1222.0 764.5C1265.7 784.1 1314.3 822.6 1336.0 854.9C1358.4 888.3 1357.9 926.7 1334.6 948.7C1322.3 960.5 1307.5 966.0 1288.4 966.0C1270.5 966.0 1248.9 959.4 1210.0 942.0C1165.3 922.0 1136.0 915.0 1103.6 916.3C1059.4 918.1 1025.6 929.8 961.0 965.7C908.5 994.8 891.9 1003.1 867.2 1012.3C838.0 1023.3 813.2 1027.2 793.0 1023.9ZM829.0 1004.3C856.5 998.8 889.3 984.4 943.5 954.2C991.4 927.6 1005.2 920.9 1032.0 911.3C1073.8 896.4 1116.6 893.6 1157.5 903.2C1174.6 907.2 1190.8 913.2 1225.5 928.5C1258.8 943.1 1271.9 947.0 1288.5 947.0C1309.6 947.0 1322.6 939.6 1330.3 923.2C1333.3 916.9 1333.5 915.9 1333.4 905.0C1333.4 892.1 1331.9 886.6 1324.9 873.0C1317.2 858.2 1301.3 840.5 1279.9 823.0C1239.7 790.2 1202.8 772.3 1163.0 766.4C1146.1 764.0 1117.5 764.9 1103.0 768.3C1065.6 777.3 1035.1 795.0 987.5 835.4C924.7 888.9 903.4 903.0 831.5 939.3C803.9 953.3 796.4 957.8 788.6 965.1C769.9 982.6 774.4 1001.7 798.2 1005.9C804.8 1007.1 819.1 1006.4 829.0 1004.3Z"/><path fill="#ffffff" fill-rule="evenodd" d="M828.0 1366.5L828.0 1288.0L841.0 1288.0L854.0 1288.0L854.0 1296.5C854.0 1301.5 854.4 1305.0 855.0 1305.0C855.5 1305.0 856.0 1304.6 856.0 1304.2C856.0 1302.2 867.1 1292.6 872.5 1290.0C895.3 1278.8 924.9 1288.4 936.8 1310.8C942.9 1322.2 944.5 1329.9 944.5 1346.5C944.4 1362.8 942.5 1371.2 936.4 1381.6C920.2 1409.2 881.5 1415.5 860.4 1394.0C855.8 1389.3 853.8 1388.0 854.1 1389.8C854.2 1390.2 854.2 1402.8 854.1 1417.8L854.0 1445.0L841.0 1445.0L828.0 1445.0L828.0 1366.5ZM519.0 1405.5C496.2 1400.9 481.8 1388.1 476.5 1367.5C475.7 1364.3 475.0 1360.3 475.0 1358.8L475.0 1356.0L488.9 1356.0L502.9 1356.0L504.0 1361.5C507.4 1377.8 523.6 1387.1 543.6 1384.1C555.3 1382.4 562.3 1377.9 566.0 1369.8C569.8 1361.4 568.1 1351.8 561.9 1346.6C556.7 1342.2 551.5 1340.4 532.9 1336.5C508.0 1331.3 498.3 1327.3 489.9 1318.9C474.3 1303.3 475.7 1273.5 492.8 1257.9C510.1 1242.1 542.4 1238.3 565.5 1249.4C580.6 1256.6 589.2 1268.3 592.4 1286.2L593.1 1290.0L579.3 1290.0L565.5 1290.0L563.8 1284.2C560.6 1273.3 551.9 1267.2 538.0 1266.3C519.7 1265.0 507.0 1273.5 507.0 1287.1C507.1 1300.4 514.8 1305.8 541.0 1311.0C566.0 1315.9 577.3 1320.4 585.8 1329.0C602.8 1346.0 599.5 1378.8 579.1 1394.3C564.8 1405.2 540.3 1409.8 519.0 1405.5ZM737.5 1405.4C716.1 1400.7 701.0 1386.1 695.3 1364.7C693.0 1356.1 693.1 1336.7 695.4 1328.1C703.0 1300.1 725.7 1283.7 754.5 1285.3C785.5 1287.0 804.1 1307.4 805.7 1341.2L806.3 1353.0L763.5 1353.0L720.7 1353.0L721.4 1358.8C722.7 1370.6 730.8 1381.1 741.2 1384.6C749.0 1387.2 762.0 1386.2 768.6 1382.6C773.4 1380.0 779.0 1373.4 779.0 1370.3C779.0 1369.3 782.0 1369.0 792.1 1369.0L805.3 1369.0L804.7 1372.4C802.5 1386.1 789.0 1399.4 772.0 1404.5C764.1 1406.9 746.2 1407.4 737.5 1405.4ZM1006.1 1405.9C982.7 1402.0 966.4 1387.7 961.5 1366.8C958.8 1355.2 957.9 1356.0 973.9 1356.0C988.6 1356.0 989.0 1356.1 989.0 1360.9C989.0 1364.3 995.1 1374.8 998.5 1377.5C1013.2 1388.6 1040.2 1386.4 1049.4 1373.2C1051.8 1369.8 1052.5 1367.6 1052.8 1362.5C1053.7 1347.9 1046.3 1342.0 1020.1 1337.0C993.8 1331.9 983.6 1327.6 974.7 1318.1C955.4 1297.2 963.3 1262.4 990.2 1249.7C1000.8 1244.7 1006.7 1243.5 1021.0 1243.6C1040.1 1243.7 1052.9 1248.0 1063.5 1258.1C1070.9 1265.1 1078.0 1279.6 1078.0 1287.7L1078.0 1290.1L1064.4 1289.8L1050.9 1289.5L1049.1 1284.3C1045.2 1272.7 1037.1 1267.2 1022.6 1266.3C1000.8 1264.9 986.6 1279.4 993.9 1295.6C997.4 1303.3 1004.7 1306.8 1026.1 1311.0C1050.9 1315.9 1062.5 1320.4 1070.5 1328.5C1086.6 1344.5 1085.6 1373.3 1068.3 1390.6C1055.3 1403.7 1030.1 1409.9 1006.1 1405.9ZM1360.6 1405.4C1347.4 1402.2 1335.3 1392.5 1329.0 1380.1C1319.4 1361.0 1319.4 1333.0 1329.2 1313.0C1333.0 1305.2 1343.1 1294.8 1350.7 1290.7C1369.8 1280.5 1395.5 1284.7 1407.6 1300.0L1411.0 1304.3L1411.0 1269.6L1411.0 1235.0L1424.5 1235.0L1438.0 1235.0L1438.0 1320.0L1438.0 1405.1L1424.8 1404.8L1411.5 1404.5L1411.2 1395.7L1410.9 1386.9L1407.5 1390.9C1396.2 1404.5 1378.9 1409.8 1360.6 1405.4ZM1508.5 1406.3C1479.3 1402.4 1460.1 1378.8 1460.0 1346.8C1460.0 1315.9 1477.5 1292.2 1504.5 1286.5C1535.5 1280.0 1562.8 1295.8 1570.5 1324.7C1571.4 1327.9 1572.4 1335.6 1572.7 1341.8L1573.3 1353.0L1530.5 1353.0L1487.7 1353.0L1488.3 1358.4C1490.1 1376.4 1503.2 1386.8 1522.4 1385.8C1534.3 1385.1 1541.3 1380.9 1544.9 1372.1L1546.2 1369.0L1559.2 1369.0L1572.2 1369.0L1571.6 1372.2C1569.5 1383.3 1559.2 1395.7 1547.7 1401.1C1537.4 1405.9 1521.5 1408.0 1508.5 1406.3ZM646.3 1404.6C637.3 1401.8 631.7 1396.5 628.3 1387.9C626.8 1384.1 626.5 1378.5 626.0 1346.0L625.5 1308.5L617.8 1308.2L610.0 1307.9L610.0 1298.0L610.0 1288.1L617.8 1287.8L625.5 1287.5L625.8 1274.2L626.1 1261.0L639.5 1261.0L653.0 1261.0L653.0 1274.5L653.0 1288.0L666.0 1288.0L679.0 1288.0L679.0 1298.0L679.0 1308.0L666.0 1308.0L653.0 1308.0L653.0 1341.5C653.0 1378.6 653.1 1379.5 659.2 1382.6C662.1 1384.1 673.1 1384.3 678.0 1382.9C679.3 1382.6 679.5 1384.1 679.5 1393.0L679.5 1403.5L675.0 1404.7C668.9 1406.2 651.5 1406.2 646.3 1404.6ZM1131.4 1404.6C1123.1 1402.0 1117.7 1396.9 1113.7 1388.3C1111.6 1383.7 1111.5 1382.3 1111.2 1345.8L1110.9 1308.0L1102.9 1308.0L1095.0 1308.0L1095.0 1298.0L1095.0 1288.0L1103.0 1288.0L1111.0 1288.0L1111.0 1274.5L1111.0 1261.0L1124.5 1261.0L1138.0 1261.0L1138.0 1274.5L1138.0 1288.0L1151.0 1288.0L1164.0 1288.0L1164.0 1298.0L1164.0 1308.0L1151.0 1308.0L1138.0 1308.0L1138.0 1341.8C1138.0 1373.7 1138.1 1375.7 1140.0 1378.8C1141.1 1380.6 1143.2 1382.5 1144.6 1383.0C1147.8 1384.3 1157.5 1384.3 1161.8 1383.1L1165.0 1382.1L1165.0 1392.6C1165.0 1403.0 1165.0 1403.0 1162.2 1404.2C1158.2 1406.0 1136.4 1406.2 1131.4 1404.6ZM1187.0 1346.5L1187.0 1288.0L1200.0 1288.0L1213.0 1288.0L1213.0 1297.5C1213.0 1302.7 1213.3 1307.0 1213.8 1307.0C1214.2 1307.0 1215.4 1305.4 1216.4 1303.5C1221.2 1294.6 1233.4 1287.1 1244.6 1286.2L1251.0 1285.7L1251.0 1298.2L1251.0 1310.7L1242.5 1311.8C1228.2 1313.7 1221.2 1318.3 1216.1 1329.0L1213.5 1334.5L1213.2 1369.8L1212.8 1405.0L1199.9 1405.0L1187.0 1405.0L1187.0 1346.5ZM1272.0 1346.5L1272.0 1288.0L1285.5 1288.0L1299.0 1288.0L1299.0 1346.5L1299.0 1405.0L1285.5 1405.0L1272.0 1405.0L1272.0 1346.5ZM895.9 1383.4C903.0 1381.3 909.9 1374.9 913.6 1366.7C916.4 1360.8 916.5 1359.8 916.5 1346.4L916.5 1332.4L912.7 1324.7C906.3 1311.8 896.6 1306.0 883.0 1307.3C863.4 1309.0 853.0 1324.9 854.2 1350.8C855.4 1376.1 873.3 1390.1 895.9 1383.4ZM1389.8 1383.5C1403.7 1379.3 1412.0 1365.3 1412.0 1345.8C1412.0 1327.0 1403.3 1312.2 1390.1 1308.3C1373.1 1303.4 1357.1 1312.2 1351.8 1329.4C1349.0 1338.3 1348.8 1353.6 1351.3 1362.0C1356.6 1379.9 1372.3 1388.7 1389.8 1383.5ZM778.5 1330.2C775.7 1311.4 760.1 1301.3 741.9 1306.6C733.9 1309.0 725.9 1317.4 723.1 1326.5C721.9 1330.2 721.0 1333.6 721.0 1334.1C721.0 1334.6 733.7 1335.0 750.1 1335.0L779.2 1335.0L778.5 1330.2ZM1545.3 1334.2C1546.2 1332.9 1543.9 1322.8 1542.0 1319.1C1533.1 1301.9 1507.3 1300.5 1495.1 1316.5C1492.5 1319.9 1488.0 1331.1 1488.0 1334.1C1488.0 1335.2 1544.7 1335.3 1545.3 1334.2ZM1280.4 1268.9C1269.1 1265.6 1265.8 1250.6 1274.6 1242.3C1284.8 1232.7 1301.3 1239.9 1301.4 1254.0C1301.4 1264.6 1290.9 1272.0 1280.4 1268.9Z"/></svg>
+            <div>
+              <p class="kicker" style="margin-bottom:8px">Brand</p>
+              <h3>Shape, then load.</h3>
+              <p>Nested insole contours: the outer lines trace the shape a scan sees; the blue core is the load we record.</p>
+              <div class="swatches" aria-label="Brand palette">
+                <span class="swatch"><i style="background:#0a0f15"></i>Night</span>
+                <span class="swatch"><i style="background:#f4f2ec"></i>Paper</span>
+                <span class="swatch"><i style="background:#2f6bff"></i>Signal</span>
+                <span class="swatch"><i style="background:#257de0"></i>Left</span>
+                <span class="swatch"><i style="background:#f47230"></i>Right</span>
+                <span class="swatch"><i style="background:#b7791f"></i>Undecided</span>
+              </div>
+            </div>
+          </div>
+          <div class="voice reveal">
+            <p class="kicker" style="margin-bottom:4px">Voice</p>
+            <h3 class="h3">Plain, specific, evidence-first.</h3>
+            <ul>
+              <li><span class="say">Say</span>"Exploratory, one adult." "Cannot decide." "To build." "Hypothesis."</li>
+              <li><span class="avoid">Avoid</span>"Clinically proven," "first," "only," "certified," diagnosis or treatment claims.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== REFERENCES ============================== -->
+    <section class="section" id="sources">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="kicker"><span class="num">11</span> Sources</p>
+            <h2 class="h2">References.</h2>
+          </div>
+          <p class="lead">External references give full authors, DOI, PMID and PMCID where they exist (bibliography revised 2026-12-20). Internal sources [1], [2], [16], [17] and [23] are StepStride data packs and documents; the R01 report/code and keyword term list are to be attached.</p>
+        </div>
+
+        <ol class="refs">
+          <li id="ref-1"><b>[1]</b><span>StepStride, <em>Three-platform user research data pack</em> (Xiaohongshu, Reddit, X; A/B/C/D coding, raw links, methods and AI-cross-check records), 2026-12-14. Internal data pack. A-class = authors who personally used a foot-related solution (shoes, insoles, doctors, surgery, PT, etc.), not insole-only; A-class authors 1,027/923/721 per the pack's author-level dedup; A-detail raw rows 1,765/1,896/1,118; uid-dedup entries 1,356/1,197/759; author dedup 1,027/923/721; the pack's uid-vs-author rule is in [1]. The conclusion's author-level count is used in the Brief. Cite the A-class definition and dedup rule when asked.</span></li>
+          <li id="ref-2"><b>[2]</b><span>StepStride, <em>R01 single-session measurement data, R01 report, project description and protocol documents</em>: 30 ES-18P xlsx files, six conditions × five activities, one adult wearer P01 (39M), 92,251 rows, 46,125.5 paired frames, A17_S/H_S duplicate (891 pairs; raw 45,234.5; R01 report 45,234), 29 segments, 1,381 walking loads from the R01 report/project description (report/code to attach); R01 data/report 2026-12-16; project description summary 2026-12-17; v1.1 manual 2026-12-18; v1.2 correction note 2026-12-18; operator screenshot 2026-12-18. Actual stack: shoe sole → sensor → insole → foot; v1.1 page 2 says sensor above the insole; the v1.2 correction note fixes this. R01 is exploratory; R02/R03 are pre-registered in v1.1 as amended by v1.2; R02/R03 data have not been collected. The original R01 report/code and social keyword term list are to attach.</span></li>
+          <li id="ref-3"><b>[3]</b><span>CADTH reports on custom-made versus prefabricated foot orthoses:
+            <span class="sub" id="ref-3a"><b>[3a]</b> Barbara AM, Horton J. <em>Custom-Made Foot Orthotics for People With Lower Limb Conditions</em>. Canadian Journal of Health Technologies. 2022;2(2). doi:<a href="https://doi.org/10.51731/cjht.2022.267" rel="noopener" target="_blank">10.51731/cjht.2022.267</a>. PMID: 37797158. CADTH Health Technology Review, RC1410-000. <a href="https://www.cda-amc.ca/sites/default/files/pdf/htis/2022/RC1410%20Custom%20Foot%20Orthotics%20Final.pdf" rel="noopener" target="_blank">https://www.cda-amc.ca/sites/default/files/pdf/htis/2022/RC1410%20Custom%20Foot%20Orthotics%20Final.pdf</a></span>
+            <span class="sub" id="ref-3b"><b>[3b]</b> Tran K, Spry C. <em>Custom-Made Foot Orthoses versus Prefabricated foot Orthoses: A Review of Clinical Effectiveness and Cost-Effectiveness</em>. Ottawa (ON): Canadian Agency for Drugs and Technologies in Health; 2019 Sep 23. PMID: 31714699. <a href="https://www.ncbi.nlm.nih.gov/books/NBK549527/" rel="noopener" target="_blank">https://www.ncbi.nlm.nih.gov/books/NBK549527/</a></span></span></li>
+          <li id="ref-4"><b>[4]</b><span>Jackson JB, Eaton K, Davis HT, McKinney E, Gonzalez TA. <em>Pilot, Randomized Comparison of Traditionally Fabricated Custom Foot Orthoses vs HP Arize 3D-Printed Orthoses for Plantar Fasciitis</em>. Foot &amp; Ankle Orthopaedics. 2026;11(1):24730114251413246. doi:<a href="https://doi.org/10.1177/24730114251413246" rel="noopener" target="_blank">10.1177/24730114251413246</a>. PMID: 41685278; PMCID: PMC12891397.</span></li>
+          <li id="ref-5"><b>[5]</b><span>Muir BC, Nickerson KA, Carranza C, Varre MS, Nagle-Christensen A, Heino D, Li EY, Ledoux WR, Telfer S. <em>Improving offloading in diabetic feet: 3D-printed custom accommodative insoles outperform standard of care</em>. PLOS One. 2026;21(11):e0363325. doi:<a href="https://doi.org/10.1371/journal.pone.0363325" rel="noopener" target="_blank">10.1371/journal.pone.0363325</a>. PMID: 43056370; PMCID: PMC13784592.</span></li>
+          <li id="ref-6"><b>[6]</b><span>Grand View Research. <em>Foot Orthotic Insoles Market Size, Share &amp; Trends Analysis Report by Material, Type, Distribution Channel, Region, and Segment Forecasts, 2026–2033</em>. Research and Markets; January 2026. Report ID 5702194. <a href="https://www.researchandmarkets.com/reports/5702194/foot-orthotic-insoles-market-size-share-and" rel="noopener" target="_blank">https://www.researchandmarkets.com/reports/5702194/foot-orthotic-insoles-market-size-share-and</a> (Accessed 2026-12-20).</span></li>
+          <li id="ref-7"><b>[7]</b><span>GlobalInfoResearch. <em>Global 3D Printed Custom Insoles Supply, Demand and Key Producers, 2026–2032</em>. MarketPublishers; August 2026. Report ID G8B2D5AF2A5BEN. <a href="https://marketpublishers.com/report/general_purpose_machinery/global-3d-printed-custom-insoles-supply-gir.html" rel="noopener" target="_blank">https://marketpublishers.com/report/general_purpose_machinery/global-3d-printed-custom-insoles-supply-gir.html</a> (Accessed 2026-12-20).</span></li>
+          <li id="ref-8"><b>[8]</b><span>Orthotic adherence studies:
+            <span class="sub" id="ref-8a"><b>[8a]</b> Oestreich C, Böhm H, Hösl M, Döderlein L, Lewens D, Dussa CU, Oberhoffer-Fritz R. <em>Orthotic bracing to treat equinus in children with spastic cerebral palsy: Recorded compliance and impact of wearing time</em>. Gait &amp; Posture. 2025;118:75-84. doi:<a href="https://doi.org/10.1016/j.gaitpost.2025.01.034" rel="noopener" target="_blank">10.1016/j.gaitpost.2025.01.034</a>. PMID: 39914247.</span>
+            <span class="sub" id="ref-8b"><b>[8b]</b> Javid K, Ross D Jr, Harati M, Bezanovski A, Driessche A, Sharma H, Abbas MJ, King BW. <em>Passive-dynamic ankle-foot orthosis use in civilian hindfoot pathology: patient-reported outcomes, satisfaction, and adherence in a retrospective cohort study</em>. Journal of Foot and Ankle Surgery. Published online November 9, 2026. doi:<a href="https://doi.org/10.1053/j.jfas.2026.11.001" rel="noopener" target="_blank">10.1053/j.jfas.2026.11.001</a>. PMID: 43003346.</span>
+            <span class="sub" id="ref-8c"><b>[8c]</b> Sedighi N, Hendry G, Pallari J, Barn R. <em>Exploring Experiences and Perspectives of Prescribed Foot Orthoses in People With Diabetes</em>. Journal of Foot and Ankle Research. 2026;19(1):e70130. doi:<a href="https://doi.org/10.1002/jfa2.70130" rel="noopener" target="_blank">10.1002/jfa2.70130</a>. PMID: 41630159; PMCID: PMC12864537.</span></span></li>
+          <li id="ref-9"><b>[9]</b><span>Heino D, Telfer S, Nagle-Christensen A, Ledoux WR, Muir BC. <em>Quantifying differences in high-pressure region mapping between dynamic in-shoe and barefoot plantar pressure in diabetic subjects</em>. Journal of Biomechanics. 2026;199:113201. doi:<a href="https://doi.org/10.1016/j.jbiomech.2026.113201" rel="noopener" target="_blank">10.1016/j.jbiomech.2026.113201</a>. PMID: 41775104; PMCID: PMC13317507.</span></li>
+          <li id="ref-10"><b>[10]</b><span>Robb K, Ryan M, Moisan G. <em>Clinical Outcomes of Custom Foot Orthoses in Progressive Collapsing Foot Deformity: A Retrospective Cohort Analysis</em>. Journal of Foot and Ankle Research. 2026;19(2):e70153. doi:<a href="https://doi.org/10.1002/jfa2.70153" rel="noopener" target="_blank">10.1002/jfa2.70153</a>. PMID: 42036887; PMCID: PMC13111764.</span></li>
+          <li id="ref-11"><b>[11]</b><span>Aydın L, Peker Karatoprak A. <em>Hybrid fabrication and biomechanical validation of a patient-specific therapeutic footwear with a replaceable insole for Charcot deformity</em>. Rapid Prototyping Journal. 2026;32(1):71-82. doi:<a href="https://doi.org/10.1108/RPJ-04-2025-0156" rel="noopener" target="_blank">10.1108/RPJ-04-2025-0156</a>.</span></li>
+          <li id="ref-12"><b>[12]</b><span>Hansen L, Fredberg U, Krogh TP, Ellingsen T, Hansen LB. <em>OP0270 Long-term prognosis in chronic plantar fasciitis based on disease duration and ultrasonic changes</em>. Annals of the Rheumatic Diseases. 2017;76(Suppl 2):168. doi:<a href="https://doi.org/10.1136/annrheumdis-2017-eular.3152" rel="noopener" target="_blank">10.1136/annrheumdis-2017-eular.3152</a>. Conference abstract.</span></li>
+          <li id="ref-13"><b>[13]</b><span>39健康网. <em>矫形鞋垫多少钱？2026年价格区间与购买渠道整理</em>. 药品通. 2026-10-26. <a href="https://ypk.39.net/0/news/src8q4ey.html" rel="noopener" target="_blank">https://ypk.39.net/0/news/src8q4ey.html</a> (Accessed 2026-12-20).</span></li>
+          <li id="ref-14"><b>[14]</b><span>Kim YJ, Choi SI, Yang H, Lee W, Hong S, Kim NY. <em>Insole-Derived Plantar Pressure Variability Reveals Dual-Task Gait Differences in Early-Stage Parkinson's Disease</em>. IEEE Journal of Translational Engineering in Health and Medicine. 2026;14:104-112. doi:<a href="https://doi.org/10.1109/JTEHM.2026.3667847" rel="noopener" target="_blank">10.1109/JTEHM.2026.3667847</a>. PMID: 41970941; PMCID: PMC13068119.</span></li>
+          <li id="ref-15"><b>[15]</b><span>Peng Y, Wang Y, Zhang Q, Chen SF, Zhang M, Li G. <em>Custom orthotic design by integrating 3D scanning and subject-specific FE modelling workflow</em>. Medical &amp; Biological Engineering &amp; Computing. 2024;62(7):2059-2071. doi:<a href="https://doi.org/10.1007/s11517-024-03067-2" rel="noopener" target="_blank">10.1007/s11517-024-03067-2</a>. PMID: 38446392; PMCID: PMC11189969.</span></li>
+          <li id="ref-16"><b>[16]</b><span>StepStride, <em>Prior-art search</em>, 2026-12-18: 12 closest alternatives — Pedar, Tekscan F-Scan, Moticon OpenGo, XSENSOR, Orpyx SI, FeetMe One, Nurvv Run, ARIONHUB, Fleet Feet/Aetrex, Red Wing Ultimate Fit, Materialise/Aetrex/Sidas/Superfeet/Foot Levelers/Footdisc, and APMA/ABC/MZ/T 249-2025/EU MDR/SNQ certifications. Full table and URLs in <code>StepStride_PriorArt_Appendix_20261218.md</code>. No widely recognized independent per-insole 'verified-fit' standard found; no 'first/only' claims.</span></li>
+          <li id="ref-17"><b>[17]</b><span>StepStride, <em>Protocol v1.2 correction note</em> (2026-12-18): amends v1.1 layer order; R01 exploratory; R02/R03 pre-registered in v1.1 as amended by v1.2 (team/coach sign-off required); no R02/R03 data. Internal protocol amendment.</span></li>
+          <li id="ref-18"><b>[18]</b><span>Mehra P, Nayak BK, Uppal H, Gupta A, Sinha S, Barath Kannan G, Singh A, Vakharia KS. <em>Plantar pressure distribution has potential to be an adjunct to predict return to sport after anterior cruciate ligament reconstruction: An observational study</em>. Journal of ISAKOS. 2026;20:101182. doi:<a href="https://doi.org/10.1016/j.jisako.2026.101182" rel="noopener" target="_blank">10.1016/j.jisako.2026.101182</a>. PMID: 42457033.</span></li>
+          <li id="ref-19"><b>[19]</b><span>Truyts Biscardi Pinto G, Antônio Leite Pereira Pinto M, Constante Souza J, Silveira Maia G, Luiz Cruz Esteves A, Cesar Salomão R, Souza Oliveira G, Shull PB, Ribeiro AP. <em>Effect of gait retraining with visual biofeedback on chronic pain, function and biomechanics parameters in runners with plantar fasciitis: a clinical trial</em>. BMC Sports Science, Medicine and Rehabilitation. 2026;18(1):67. doi:<a href="https://doi.org/10.1186/s13102-025-01471-1" rel="noopener" target="_blank">10.1186/s13102-025-01471-1</a>. PMID: 41501881; PMCID: PMC12882124.</span></li>
+          <li id="ref-20"><b>[20]</b><span>Avcı EE, Akgün G, Uygur ME, Polat MG, Demirbüken İ. <em>Improving partial weight bearing compliance with a smart insole: Validity, reliability, and feasibility study</em>. Foot and Ankle Surgery. 2025;31(7):645-651. doi:<a href="https://doi.org/10.1016/j.fas.2025.04.007" rel="noopener" target="_blank">10.1016/j.fas.2025.04.007</a>. PMID: 40280798.</span></li>
+          <li id="ref-21"><b>[21]</b><span>Song D, Lyu S, Zhang H, Wang H, Li G, Jiang S, Liu X, Zheng J. <em>Coronary artery bypass grafting patients' preferences and willingness to pay for remote cardiac rehabilitation: discrete choice experiment study</em>. BMC Health Services Research. 2026;26(1):1061. doi:<a href="https://doi.org/10.1186/s12913-026-14817-3" rel="noopener" target="_blank">10.1186/s12913-026-14817-3</a>. PMID: 42231302; PMCID: PMC13445852.</span></li>
+          <li id="ref-22"><b>[22]</b><span>郭博昊. <em>千亿康复医疗器械市场再迎政策加持</em>. 证券时报. 2026-07-14:A002. <a href="https://stcn.com/article/detail/4015832.html" rel="noopener" target="_blank">https://stcn.com/article/detail/4015832.html</a> (Accessed 2026-12-20).</span></li>
+          <li id="ref-23"><b>[23]</b><span>StepStride, <em>R01 LoadSense reanalysis</em> (walking/standing left-right load symmetry; standing top-three-of-18; internal, 2026-12-18): <code>StepStride_LoadSense_EvidencePack_20261218.md</code>. R01 is exploratory; one adult; not a clinical or R02/R03 result.</span></li>
+          <li id="ref-24"><b>[24]</b><span>AOK Baden-Württemberg, <em>Anlage 31 zur Vergütungsvereinbarung – Plantare Fußdruckmessung</em> (plantar pressure measurement, €54.21 per foot/case; 1x per foot/case), accessed 2026-12-20: <a href="https://www.aok.de/gp/fileadmin/user_upload/Hilfsmittel/Orthopaedie-Schuhtechnik/BW/LIOST/bw_pg31_1x01L31_Anhang_Verguetungsvereinbarung.pdf" rel="noopener" target="_blank">https://www.aok.de/gp/fileadmin/user_upload/Hilfsmittel/Orthopaedie-Schuhtechnik/BW/LIOST/bw_pg31_1x01L31_Anhang_Verguetungsvereinbarung.pdf</a></span></li>
+          <li id="ref-25"><b>[25]</b><span>GII Research, <em>Foot Orthotic Insoles – Market Share Analysis, Industry Trends &amp; Statistics, Growth Forecasts (2026–2031)</em>, 2026; custom pairs USD 200–800, limited reimbursement, accessed 2026-12-20: <a href="https://www.giiresearch.com/report/moi2124794-foot-orthotic-insoles-market-share-analysis.html" rel="noopener" target="_blank">https://www.giiresearch.com/report/moi2124794-foot-orthotic-insoles-market-share-analysis.html</a></span></li>
+        </ol>
+
+        <p class="fine reveal" style="margin-top:18px">Note: [9]–[12], [14] and [15] are background/supporting references; they are not cited in the Brief text.</p>
+
+        <div class="ai-box reveal">
+          <strong>AI use</strong>
+          AI was used for data-analysis support, coding support, drafting and language editing. The students verify every number, write the final text in their own words, and disclose AI assistance as required by Conrad China 2026–27 rules. The coach only guides. The validated 3D-printed insole product, delivery of the 4–5 deposited sensor units, replacement-timing model, strength-training validation, patient pilot, clinical outcomes, verification kit/software/report, R02/R03 data, signed clinic/partner, adopted standard, per-insole revenue and benchmark data are future work or hypotheses, not claims.
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <a class="brand" href="#top" aria-label="StepStride — back to top">
+            <svg class="brand-mark" viewBox="530 580 986 611" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M683.5 1169.3C613.6 1161.0 566.0 1118.8 554.3 1054.8C551.7 1040.5 551.9 1004.8 554.7 992.0C560.8 964.3 574.1 942.7 595.9 925.2C611.4 912.7 625.4 904.8 661.5 888.1C739.6 851.8 790.8 816.0 897.0 723.5C965.6 663.7 989.7 646.1 1030.4 626.4C1056.2 613.9 1084.5 605.7 1111.8 602.9C1131.0 600.9 1173.4 602.2 1191.0 605.3C1249.5 615.6 1304.5 645.7 1367.5 701.8C1443.1 769.2 1483.9 834.8 1493.6 904.9C1496.0 922.3 1495.1 968.6 1492.1 982.3C1478.8 1042.9 1438.0 1082.7 1378.0 1093.6C1366.2 1095.8 1334.2 1096.6 1318.3 1095.1C1292.7 1092.7 1274.2 1087.9 1231.8 1072.6C1152.1 1044.0 1121.4 1039.8 1069.3 1050.6C1033.7 1057.9 1005.4 1068.9 933.6 1103.4C840.4 1148.3 801.8 1162.0 751.7 1168.5C740.9 1169.9 692.9 1170.5 683.5 1169.3ZM728.5 1135.4C770.6 1132.1 821.4 1114.4 904.5 1074.0C1009.3 1023.0 1049.4 1011.0 1114.6 1011.0C1163.3 1011.0 1184.5 1015.4 1252.5 1039.5C1308.0 1059.2 1331.4 1064.0 1354.8 1060.6C1418.4 1051.2 1460.7 1002.1 1460.4 938.0C1460.2 893.4 1438.6 841.9 1399.4 792.5C1388.2 778.5 1343.5 733.7 1326.5 719.6C1268.7 671.6 1223.4 647.9 1172.5 638.9C1122.6 630.0 1068.9 644.4 1014.0 681.2C989.9 697.4 975.2 709.3 926.8 751.3C887.9 785.0 879.5 792.1 862.5 806.1C803.8 854.3 754.2 886.8 698.5 913.5C688.6 918.3 672.8 925.9 663.4 930.5C615.6 953.9 594.0 978.0 587.6 1015.2C586.3 1022.7 586.3 1025.0 587.5 1033.2C595.2 1084.5 632.8 1122.6 686.5 1133.4C696.3 1135.4 711.1 1136.9 716.5 1136.4C718.7 1136.2 724.1 1135.8 728.5 1135.4ZM712.9 1104.9C668.6 1098.4 638.6 1071.4 632.9 1033.1C631.3 1022.1 632.3 995.6 634.5 987.5C640.1 967.6 654.3 949.7 676.3 935.0C681.4 931.6 702.1 920.6 722.5 910.6C769.8 887.3 796.9 871.8 827.5 850.6C859.9 828.3 879.4 813.1 923.5 776.0C939.5 762.5 958.4 746.8 965.6 741.0C1017.4 699.4 1060.2 678.5 1105.9 672.5C1118.5 670.8 1160.5 670.5 1173.0 672.0C1221.9 677.9 1268.3 699.6 1319.0 740.3C1398.1 803.7 1430.3 860.1 1427.7 930.4C1426.9 953.3 1423.3 968.4 1415.1 983.6C1395.1 1020.6 1360.8 1037.0 1308.0 1034.5C1280.4 1033.3 1260.0 1028.2 1221.4 1013.2C1143.5 982.8 1115.0 978.9 1063.0 991.6C1032.5 999.1 1006.9 1009.6 951.2 1037.8C859.8 1083.9 824.6 1097.6 780.8 1104.0C766.6 1106.1 724.8 1106.7 712.9 1104.9ZM763.5 1070.4C799.7 1065.4 833.8 1052.3 912.3 1013.2C989.6 974.7 1007.6 967.1 1042.0 958.4C1066.6 952.2 1079.9 950.7 1111.0 950.7C1156.9 950.7 1178.1 955.3 1237.7 978.3C1281.2 995.1 1297.7 999.5 1317.0 999.4C1331.4 999.4 1343.1 996.2 1354.8 989.3C1380.7 973.9 1396.7 941.7 1392.5 913.5C1385.8 869.1 1358.7 827.3 1308.0 783.4C1258.9 740.9 1212.5 715.8 1167.5 707.4C1152.7 704.6 1126.2 704.8 1112.1 707.9C1065.3 717.9 1030.6 738.3 962.5 796.0C871.1 873.3 829.2 901.7 745.5 943.0C705.1 962.9 697.2 967.8 685.0 980.0C671.3 993.6 664.7 1009.3 667.6 1020.8C674.8 1048.8 699.3 1067.5 734.5 1071.9C742.3 1072.8 747.5 1072.6 763.5 1070.4Z"/><path fill="#2f6bff" fill-rule="evenodd" d="M785.0 1031.9C771.8 1029.7 759.4 1020.7 753.7 1009.1C750.7 1002.9 750.5 1001.9 750.1 989.1C749.6 967.5 752.5 959.2 765.3 946.2C776.3 935.1 787.5 928.4 835.5 904.2C884.6 879.5 903.7 866.4 962.5 817.5C990.0 794.6 1002.5 784.7 1014.0 777.0C1041.7 758.5 1067.2 747.2 1094.5 741.4C1109.4 738.2 1147.5 736.9 1166.2 739.0C1209.7 743.6 1252.9 763.2 1296.6 798.1C1331.4 825.9 1351.2 851.4 1358.1 877.7C1360.7 887.5 1361.4 919.0 1359.1 928.0C1353.6 950.7 1335.8 967.7 1312.8 972.4C1301.2 974.8 1274.6 974.6 1262.0 972.0C1249.0 969.4 1228.3 961.8 1202.0 950.0C1161.1 931.7 1125.2 922.4 1104.1 924.5C1060.1 928.8 1030.1 939.8 969.0 973.7C896.7 1013.8 869.2 1025.7 835.6 1031.5C825.7 1033.2 794.4 1033.4 785.0 1031.9ZM820.8 996.4C848.8 990.6 881.3 976.4 935.5 946.2C983.4 919.6 997.2 912.9 1024.0 903.3C1052.7 893.1 1074.1 889.7 1109.5 889.6C1144.0 889.6 1161.0 892.4 1190.5 902.8C1206.2 908.4 1204.8 907.8 1233.5 920.5C1267.4 935.4 1283.9 940.2 1293.9 938.0C1306.7 935.2 1316.7 927.2 1322.2 915.4C1325.8 907.7 1325.9 903.7 1322.9 894.9C1317.5 879.0 1308.8 866.0 1292.7 849.9C1244.2 801.3 1180.5 770.8 1133.0 773.3C1091.3 775.5 1051.5 795.8 995.5 843.4C931.9 897.5 913.2 909.9 835.7 949.3C809.0 962.9 801.2 967.8 793.6 976.1C786.8 983.5 785.9 986.2 789.1 989.7C796.1 997.2 806.4 999.4 820.8 996.4Z"/></svg>
+            <span class="brand-word">StepStride</span>
+          </a>
+          <p class="footer-claim">Load symmetry,<br>not just a scan.</p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="#problem">The problem</a></li>
+            <li><a href="#method">The method</a></li>
+            <li><a href="#model3d">LinkPod 3D model</a></li>
+            <li><a href="#evidence">R01 evidence</a></li>
+            <li><a href="#protocol">Protocol &amp; report</a></li>
+            <li><a href="#canvas">Lean Canvas</a></li>
+            <li><a href="#sources">References</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Status</h4>
+          <ul>
+            <li>Conrad Challenge 2026–27 · Health &amp; Nutrition</li>
+            <li>Student project</li>
+            <li>No payment or checkout on this site</li>
+            <li>No insole commission</li>
+            <li>Not a medical device · No diagnosis or treatment claims</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 StepStride. Proposed independent verification — not a formal certification, not an insole brand.</span>
+        <span>Version H4 · Illustrations are concepts, not measured data.</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

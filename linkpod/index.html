@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#050811" />
+  <meta name="description" content="StepStride LoadSense LinkPod cyberpunk 3D deconstruction experience" />
+  <title>LoadSense · LinkPod 3D Deconstruction</title>
+  <script type="module" crossorigin src="./assets/index-CH1G-aQK.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-D11yv0LJ.css">
+</head>
+<body>
+  <main id="viewer" aria-label="LinkPod 3D deconstruction experience">
+    <section id="stage" aria-label="Interactive 3D model canvas"></section>
+    <canvas id="hud" aria-hidden="true"></canvas>
+
+    <div id="loading" role="status">
+      <span class="loader-ring"></span>
+      <strong>LINKPOD SYSTEM</strong>
+      <span id="loading-detail">Loading 3D models and animation…</span>
+    </div>
+
+    <section id="controls" aria-label="Animation playback controls">
+      <div class="control-row">
+        <button id="play" class="primary" type="button" aria-label="Pause animation">Pause</button>
+        <button id="restart" type="button">Replay</button>
+        <button id="explode" type="button">Explode 7 Layers</button>
+        <button id="camera-mode" type="button" aria-pressed="true">Director Camera</button>
+        <button id="sound" type="button" aria-pressed="false">Sound Off</button>
+        <button id="fullscreen" class="icon-button" type="button" aria-label="Enter fullscreen">Fullscreen</button>
+      </div>
+      <div class="timeline-row">
+        <output id="time">00.0 s</output>
+        <input id="timeline" type="range" min="0" max="20" step="0.01" value="0" aria-label="Animation timeline" />
+        <span>20.0 s</span>
+      </div>
+      <div class="hint">Drag the timeline to inspect the structure · Orbit and zoom in Free Orbit mode</div>
+    </section>
+
+    <div id="error" role="alert" hidden></div>
+  </main>
+</body>
+</html>
